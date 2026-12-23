@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="HARA CHARA • 0002">
+  <defs>
+    <linearGradient id="bg-0002" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#173d23"/>
+      <stop offset="100%" stop-color="#275e38"/>
+    </linearGradient>
+    <radialGradient id="glow-0002" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="rgba(255,245,220,0.22)"/>
+      <stop offset="100%" stop-color="rgba(255,245,220,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-0002)"/>
+  <rect width="800" height="600" fill="url(#glow-0002)"/>
+  <rect x="24" y="24" width="752" height="552" rx="22" fill="none" stroke="#d8f0c8" stroke-opacity="0.38" stroke-width="2"/>
+  <path d="M64 552V188C64 110 144 64 400 64s336 46 336 124v364" fill="none" stroke="#d8f0c8" stroke-opacity="0.24" stroke-width="2" stroke-dasharray="7 7"/>
+  
+        <path d="M400 390V210" stroke="#d8f0c8" stroke-width="5" stroke-linecap="round"/>
+        <path d="M400 340c-54-10-92-45-100-96 54 8 92 44 100 96z" fill="#d8f0c8" opacity="0.88"/>
+        <path d="M400 305c54-10 92-45 100-96-54 8-92 44-100 96z" fill="#d8f0c8" opacity="0.88"/>
+        <path d="M400 245c-40-18-62-52-52-94 36 22 56 54 52 94z" fill="#d8f0c8" opacity="0.95"/>
+        <path d="M400 245c40-18 62-52 52-94-36 22-56 54-52 94z" fill="#d8f0c8" opacity="0.95"/>
+        <path d="M300 390h200" stroke="#d8f0c8" stroke-width="5" stroke-linecap="round"/>
+  <g transform="translate(400 475)">
+    <rect x="-132" y="-22" width="264" height="44" rx="22" fill="rgba(0,0,0,0.28)" stroke="#d8f0c8" stroke-opacity="0.45"/>
+    <text x="0" y="6" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="1.8" fill="#d8f0c8">HARA CHARA • 0002</text>
+  </g>
+</svg>

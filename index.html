@@ -55,6 +55,7 @@
 
       <nav class="main-nav" aria-label="मुख्य नेविगेशन">
         <a href="#about" data-i18n="navAbout">परिचय</a>
+        <a href="#gallery" data-i18n="navGallery">गैलरी</a>
         <a href="#seva" data-i18n="navSeva">गौ सेवा</a>
         <a href="#donate" data-i18n="navDonate">दान व 80G</a>
         <a href="#festivals" data-i18n="navFestivals">वार्षिक पर्व</a>
@@ -74,6 +75,7 @@
     <div class="mobile-drawer" id="mobileDrawer" hidden>
       <nav class="mobile-drawer__nav" aria-label="मोबाइल नेविगेशन">
         <a href="#about" data-i18n="navAbout">परिचय</a>
+        <a href="#gallery" data-i18n="navGallery">गैलरी</a>
         <a href="#seva" data-i18n="navSeva">गौ सेवा</a>
         <a href="#donate" data-i18n="navDonate">दान व 80G</a>
         <a href="#festivals" data-i18n="navFestivals">वार्षिक पर्व</a>
@@ -99,6 +101,7 @@
           src="assets/hero-gausevak.jpg"
           alt="हुरा बा गौ सेवा संस्थान के समर्पित गौ सेवक दो प्यारे बछड़ों के साथ प्रेमपूर्वक सेवा करते हुए"
           class="hero__img"
+          fetchpriority="high"
         />
       </div>
       <div class="hero__scrim" aria-hidden="true"></div>
@@ -222,6 +225,72 @@
               <a href="https://wa.me/918905912191?text=%E0%A4%9C%E0%A4%AF%20%E0%A4%97%E0%A5%8C%20%E0%A4%AE%E0%A4%BE%E0%A4%A4%E0%A4%BE%21%20%E0%A4%AE%E0%A5%88%E0%A4%82%20%E0%A4%9C%E0%A4%A8%E0%A5%8D%E0%A4%AE%E0%A4%A6%E0%A4%BF%E0%A4%A8%20%2F%20%E0%A4%B6%E0%A5%81%E0%A4%AD%20%E0%A4%85%E0%A4%B5%E0%A4%B8%E0%A4%B0%20%E0%A4%AA%E0%A4%B0%20%E0%A4%97%E0%A5%8C%E0%A4%AE%E0%A4%BE%E0%A4%A4%E0%A4%BE%20%E0%A4%95%E0%A5%8B%20%E0%A4%B2%E0%A4%BE%E0%A4%AA%E0%A4%B8%E0%A5%80%2C%20%E0%A4%97%E0%A5%81%E0%A4%A1%E0%A4%BC%20%E0%A4%B5%20%E0%A4%B9%E0%A4%B0%E0%A5%80%20%E0%A4%98%E0%A4%BE%E0%A4%B8%20%E0%A4%95%E0%A4%BE%20%E0%A4%AD%E0%A5%8B%E0%A4%97%20%E0%A4%B2%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%A8%E0%A4%BE%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%A4%E0%A4%BE%2F%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%A4%E0%A5%80%20%E0%A4%B9%E0%A5%82%E0%A4%81%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="btn btn--outline-maroon btn--sm" data-i18n="muhimBtn">भोग बुक करें</a>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gaushala Photo Gallery Carousel (Just above Seva Programs) -->
+    <section class="section section--gallery" id="gallery" aria-labelledby="galleryHeading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow" data-i18n="galleryEyebrow">गौशाला सेवा झलकियाँ</p>
+          <h2 class="section-title" id="galleryHeading" data-i18n="galleryTitle">पावन गौ सेवा के सजीव दर्शन</h2>
+          <p class="section-desc" data-i18n="galleryDesc">
+            संस्थान में 400+ गौवंश की दैनिक देखभाल, हरा चारा, लापसी भोग और पावन उत्सवों की झलकियाँ।
+          </p>
+        </div>
+
+        <div
+          class="gallery-carousel"
+          id="galleryCarousel"
+          role="region"
+          aria-roledescription="carousel"
+          aria-label="गौशाला फोटो स्लाइडर"
+        >
+          <div class="carousel-controls">
+            <button
+              type="button"
+              class="carousel-btn carousel-btn--prev"
+              data-direction="previous"
+              aria-label="पिछली फोटो"
+            >
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 18l-6-6 6-6" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              class="carousel-btn carousel-btn--next"
+              data-direction="next"
+              aria-label="अगली फोटो"
+            >
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+
+          <div
+            class="carousel-track"
+            id="galleryTrack"
+            tabindex="0"
+            role="group"
+            aria-label="फोटो स्लाइड्स"
+          ></div>
+
+          <p class="visually-hidden" id="galleryStatus" role="status" aria-live="polite"></p>
+
+          <nav class="carousel-markers" id="galleryMarkers" aria-label="फोटो चुनें"></nav>
+        </div>
+
+        <div class="gallery-footer">
+          <a href="gallery.html" class="btn btn--saffron btn--lg" id="viewAllGalleryLink">
+            <span data-i18n="galleryViewAll">सभी फोटो देखें</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <p class="gallery-upload-hint" data-i18n="galleryHint">
+            सभी फोटो एवं उनके विवरण देखने के लिए ऊपर दिए गए बटन पर क्लिक करें।
+          </p>
         </div>
       </div>
     </section>
@@ -886,6 +955,7 @@
         <h4>त्वरित लिंक</h4>
         <ul>
           <li><a href="#about">हमारा परिचय</a></li>
+          <li><a href="#gallery" data-i18n="navGallery">गैलरी</a></li>
           <li><a href="#seva">गौ सेवा कार्य</a></li>
           <li><a href="#donate">दान व 80G विवरण</a></li>
           <li><a href="#festivals">वार्षिक पर्व</a></li>

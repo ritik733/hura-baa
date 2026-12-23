@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="GAUSHALA SHED • 0004">
+  <defs>
+    <linearGradient id="bg-0004" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141845"/>
+      <stop offset="100%" stop-color="#1e2460"/>
+    </linearGradient>
+    <radialGradient id="glow-0004" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="rgba(255,245,220,0.22)"/>
+      <stop offset="100%" stop-color="rgba(255,245,220,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-0004)"/>
+  <rect width="800" height="600" fill="url(#glow-0004)"/>
+  <rect x="24" y="24" width="752" height="552" rx="22" fill="none" stroke="#ebd39f" stroke-opacity="0.38" stroke-width="2"/>
+  <path d="M64 552V188C64 110 144 64 400 64s336 46 336 124v364" fill="none" stroke="#ebd39f" stroke-opacity="0.24" stroke-width="2" stroke-dasharray="7 7"/>
+  
+        <path d="M230 270l170-100 170 100" stroke="#ebd39f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <path d="M265 270v125h270V270" stroke="#ebd39f" stroke-width="5" fill="rgba(255,255,255,0.08)"/>
+        <path d="M345 395v-75c0-30 24-54 55-54s55 24 55 54v75" fill="#ebd39f" opacity="0.9"/>
+        <circle cx="400" cy="215" r="18" fill="#ebd39f"/>
+  <g transform="translate(400 475)">
+    <rect x="-132" y="-22" width="264" height="44" rx="22" fill="rgba(0,0,0,0.28)" stroke="#ebd39f" stroke-opacity="0.45"/>
+    <text x="0" y="6" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="1.8" fill="#ebd39f">GAUSHALA SHED • 0004</text>
+  </g>
+</svg>

@@ -91,7 +91,20 @@
       addrLabel: 'पूर्ण पता',
       phoneLabel: 'सम्पर्क सूत्र (अध्यक्ष / प्रबन्धक / हेल्पलाइन)',
       emailLabel: 'आधिकारिक ईमेल',
-      mapBtn: 'गूगल मैप पर दिशा देखें ↗'
+      mapBtn: 'गूगल मैप पर दिशा देखें ↗',
+      navGallery: 'गैलरी',
+      galleryEyebrow: 'गौशाला सेवा झलकियाँ',
+      galleryTitle: 'पावन गौ सेवा के सजीव दर्शन',
+      galleryDesc: 'संस्थान में 400+ गौवंश की दैनिक देखभाल, हरा चारा, लापसी भोग और पावन उत्सवों की झलकियाँ।',
+      galleryViewAll: 'सभी फोटो देखें',
+      galleryHint: 'सभी 10 फोटो एवं उनके विवरण देखने के लिए ऊपर दिए गए बटन पर क्लिक करें।',
+      galleryModalEyebrow: 'हुरा बा गौ सेवा संस्थान • फोटो संग्रह',
+      galleryModalTitle: 'सम्पूर्ण गौ सेवा फोटो गैलरी',
+      galleryBackHome: '← मुख्य पृष्ठ पर वापस जाएं',
+      galleryPageDesc: 'यहाँ संस्थान की 10 प्रमुख सेवा झलकियाँ एवं प्रत्येक फोटो के नीचे उसका विवरण दिया गया है।',
+      galleryLoadMore: 'और 10 फोटो लोड करें',
+      galleryLockedBadge: 'लॉक',
+      galleryLoadMoreNote: 'अगले 10 फोटो जल्द ही जोड़े जाएंगे — यह विकल्प फ़िलहाल लॉक है।'
     },
     en: {
       skip: 'Skip to main content',
@@ -170,7 +183,20 @@
       addrLabel: 'Full Address',
       phoneLabel: 'Phone Numbers (Committee & Helpline)',
       emailLabel: 'Official Email',
-      mapBtn: 'Open in Google Maps ↗'
+      mapBtn: 'Open in Google Maps ↗',
+      navGallery: 'Gallery',
+      galleryEyebrow: 'Gaushala Photo Gallery',
+      galleryTitle: 'Glimpses of Daily Gau Seva',
+      galleryDesc: 'Moments of daily care, green fodder service, shelter life, and sacred festivals for 400+ cows & calves.',
+      galleryViewAll: 'View All',
+      galleryHint: 'Click “View All” above to open the gallery page with all 10 photos and comments.',
+      galleryModalEyebrow: 'Hura Ba Gau Seva Sansthan • Photo Collection',
+      galleryModalTitle: 'Full Gau Seva Photo Gallery',
+      galleryBackHome: '← Back to Home',
+      galleryPageDesc: 'Browse 10 featured Gaushala service photos with their comments below.',
+      galleryLoadMore: 'Load More',
+      galleryLockedBadge: 'Locked',
+      galleryLoadMoreNote: 'Next 10 photos will be added soon — Load More is currently locked.'
     }
   };
 
@@ -245,21 +271,42 @@
     btn.addEventListener('click', () => setBiMode(btn.dataset.biMode || 'both'));
   });
 
+  let currentLang = document.documentElement.lang === 'en' ? 'en' : 'hi';
+  try {
+    const savedLang = localStorage.getItem('hura_lang');
+    if (savedLang === 'en' || savedLang === 'hi') currentLang = savedLang;
+  } catch { /* ignore storage errors */ }
+  let onLanguageChanged = () => {};
+
+  const applyLanguage = (lang, { silent = false } = {}) => {
+    currentLang = lang === 'en' ? 'en' : 'hi';
+    document.documentElement.lang = currentLang;
+    try {
+      localStorage.setItem('hura_lang', currentLang);
+    } catch { /* ignore storage errors */ }
+    $$('.lang-btn').forEach((b) => {
+      const active = (b.dataset.lang === 'en' ? 'en' : 'hi') === currentLang;
+      b.classList.toggle('is-active', active);
+      b.setAttribute('aria-pressed', String(active));
+    });
+    const dict = i18n[currentLang];
+    $$('[data-i18n]').forEach((el) => {
+      const key = el.dataset.i18n;
+      if (dict[key]) el.textContent = dict[key];
+    });
+    onLanguageChanged(currentLang);
+    if (!silent) {
+      showToast(currentLang === 'hi' ? 'भाषा हिंदी में सेट की गई' : 'Language switched to English');
+    }
+  };
+
+  if (currentLang === 'en') {
+    applyLanguage('en', { silent: true });
+  }
+
   $$('.lang-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const lang = btn.dataset.lang === 'en' ? 'en' : 'hi';
-      document.documentElement.lang = lang;
-      $$('.lang-btn').forEach((b) => {
-        const active = b === btn;
-        b.classList.toggle('is-active', active);
-        b.setAttribute('aria-pressed', String(active));
-      });
-      const dict = i18n[lang];
-      $$('[data-i18n]').forEach((el) => {
-        const key = el.dataset.i18n;
-        if (dict[key]) el.textContent = dict[key];
-      });
-      showToast(lang === 'hi' ? 'भाषा हिंदी में सेट की गई' : 'Language switched to English');
+      applyLanguage(btn.dataset.lang === 'en' ? 'en' : 'hi');
     });
   });
 
@@ -412,6 +459,601 @@
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') closeModals();
   });
+
+  /* ==========================================================================
+     Gaushala Photo Gallery Carousel (0001..0010) & Full Gallery Dialog
+     ========================================================================== */
+  const DEFAULT_GALLERY_ITEMS = [
+    {
+      slot: '0001',
+      placeholder: 'assets/placeholders/0001.svg',
+      tag: { hi: 'दैनिक सेवा', en: 'Daily Seva' },
+      title: { hi: 'प्रातःकालीन गौ सेवा व बछड़ों की देखभाल', en: 'Morning Gau Seva & Calf Care' },
+      comment: {
+        hi: 'प्रतिदिन सूर्योदय के साथ गौ सेवकों द्वारा बछड़ों व गौमाता की प्रेमपूर्वक देखभाल और स्वच्छता सेवा।',
+        en: 'Loving morning care, grooming, and shelter cleaning for cows and calves by dedicated Gau Sevaks.'
+      }
+    },
+    {
+      slot: '0002',
+      placeholder: 'assets/placeholders/0002.svg',
+      tag: { hi: 'हरा चारा', en: 'Green Fodder' },
+      title: { hi: 'ताज़ा हरा चारा एवं पौष्टिक आहार वितरण', en: 'Fresh Green Fodder Distribution' },
+      comment: {
+        hi: '400+ गौवंश के लिए प्रतिदिन ताजी हरी घास, कुट्टी एवं संतुलित सूखे चारे की नियमित व्यवस्था।',
+        en: 'Daily distribution of fresh green grass, chaff, and nutritious dry fodder for 400+ sheltered cattle.'
+      }
+    },
+    {
+      slot: '0003',
+      placeholder: 'assets/placeholders/0003.svg',
+      tag: { hi: 'भोग मुहिम', en: 'Bhog Campaign' },
+      title: { hi: 'जन्मदिन व शुभ अवसर पर लापसी-गुड़ भोग', en: 'Lapsi & Jaggery Birthday Bhog' },
+      comment: {
+        hi: 'भामाशाहों द्वारा जन्मदिन, विवाह वर्षगांठ व पुण्य तिथियों पर गौमाता को लापसी व गुड़ का पावन भोग।',
+        en: 'Devotees celebrate birthdays and auspicious family occasions by offering traditional lapsi and jaggery.'
+      }
+    },
+    {
+      slot: '0004',
+      placeholder: 'assets/placeholders/0004.svg',
+      tag: { hi: 'सुरक्षित आश्रय', en: 'Safe Shelter' },
+      title: { hi: 'विशाल छायादार गौशाला शेड परिसर', en: 'Spacious Shaded Gaushala Sheds' },
+      comment: {
+        hi: 'धूप, वर्षा और शीत ऋतु से गौवंश की रक्षा हेतु हवादार एवं स्वच्छ छायादार आश्रय स्थल।',
+        en: 'Clean, well-ventilated shaded sheds protecting rescued and elderly cattle through all seasons.'
+      }
+    },
+    {
+      slot: '0005',
+      placeholder: 'assets/placeholders/0005.svg',
+      tag: { hi: 'जल सेवा', en: 'Water Service' },
+      title: { hi: 'स्वच्छ पेयजल कुंड एवं नियमित सफाई', en: 'Clean Drinking Water Troughs' },
+      comment: {
+        hi: 'गौशाला परिसर में 24 घंटे ताजे व स्वच्छ पीने के पानी के कुंड तथा उनकी दैनिक धुलाई व्यवस्था।',
+        en: 'Fresh, clean water troughs maintained and refilled round the clock across the gaushala campus.'
+      }
+    },
+    {
+      slot: '0006',
+      placeholder: 'assets/placeholders/0006.svg',
+      tag: { hi: 'स्वास्थ्य रक्षा', en: 'Health Care' },
+      title: { hi: 'वृद्ध व घायल गौवंश की चिकित्सा सेवा', en: 'Veterinary Care for Injured Cows' },
+      comment: {
+        hi: 'आश्रयहीन, वृद्ध एवं घायल गौवंश का समय पर पशु चिकित्सकों द्वारा उपचार और विशेष पोषण देखभाल।',
+        en: 'Timely veterinary treatment, wound care, and special recovery nutrition for rescued and aged cattle.'
+      }
+    },
+    {
+      slot: '0007',
+      placeholder: 'assets/placeholders/0007.svg',
+      tag: { hi: 'वार्षिक पर्व', en: 'Festival' },
+      title: { hi: 'श्रीकृष्ण जन्माष्टमी पावन गौ पूजन', en: 'Janmashtami Sacred Gau Puja' },
+      comment: {
+        hi: 'जन्माष्टमी महोत्सव पर पारंपरिक गौ पूजन, भजन-कीर्तन और समूचे गौवंश के लिए विशेष महाभोग।',
+        en: 'Traditional Gau Puja, devotional kirtan, and festive feast arranged for cows during Janmashtami.'
+      }
+    },
+    {
+      slot: '0008',
+      placeholder: 'assets/placeholders/0008.svg',
+      tag: { hi: 'अन्नकूट पर्व', en: 'Govardhan' },
+      title: { hi: 'गोवर्धन पूजा एवं पारंपरिक श्रृंगार', en: 'Govardhan Puja & Adornment' },
+      comment: {
+        hi: 'कार्तिक माह में ग्रामवासियों के संग गोवर्धन पूजन, गौमाता का पावन श्रृंगार एवं सामूहिक आरती।',
+        en: 'Community Govardhan Puja celebration featuring traditional cow adornment and evening Gau Aarti.'
+      }
+    },
+    {
+      slot: '0009',
+      placeholder: 'assets/placeholders/0009.svg',
+      tag: { hi: 'वैदिक यज्ञ', en: 'Vedic Yajna' },
+      title: { hi: 'गायत्री यज्ञ एवं मकर संक्रांति पुण्य दान', en: 'Gayatri Yajna & Sankranti Seva' },
+      comment: {
+        hi: 'गौवंश के उत्तम स्वास्थ्य व क्षेत्र की सुख-शांति हेतु वैदिक हवन तथा संक्रांति पर तिल-गुड़ सेवा।',
+        en: 'Vedic Gayatri Yajna prayers for cattle well-being alongside Makar Sankranti sesame and jaggery charity.'
+      }
+    },
+    {
+      slot: '0010',
+      placeholder: 'assets/placeholders/0010.svg',
+      tag: { hi: 'करजू परिसर', en: 'Karju Campus' },
+      title: { hi: 'भक्तों का गौशाला दर्शन एवं भामाशाह सहयोग', en: 'Devotee Visits & Bhamashah Support' },
+      comment: {
+        hi: 'ग्राम करजू स्थित गौशाला में सपरिवार दर्शन करने पधारे भक्तजन एवं समाज के उदार दानदाता।',
+        en: 'Families and Bhamashah supporters visiting the Karju gaushala campus to offer seva in person.'
+      }
+    }
+  ];
+
+  const galleryUiText = {
+    hi: {
+      carouselLabel: 'गौशाला फोटो स्लाइडर',
+      prevBtnLabel: 'पिछली फोटो',
+      nextBtnLabel: 'अगली फोटो',
+      trackLabel: 'फोटो स्लाइड्स',
+      markersLabel: 'फोटो चुनें',
+      slideLabel: (n, total) => `${total} में से ${n}`,
+      markerLabel: (n, title) => `फोटो ${n}: ${title}`,
+      statusText: (n, total, title) => `फोटो ${n} / ${total}: ${title}`,
+      openPhotoHint: 'बड़ा दृश्य और पूरा विवरण देखने के लिए क्लिक करें'
+    },
+    en: {
+      carouselLabel: 'Gaushala photo carousel',
+      prevBtnLabel: 'Previous slide',
+      nextBtnLabel: 'Next slide',
+      trackLabel: 'Photo slides',
+      markersLabel: 'Choose a slide',
+      slideLabel: (n, total) => `${n} of ${total}`,
+      markerLabel: (n, title) => `Go to slide ${n}: ${title}`,
+      statusText: (n, total, title) => `Slide ${n} of ${total}: ${title}`,
+      openPhotoHint: 'Click to view larger image and comment'
+    }
+  };
+
+  let galleryItems = DEFAULT_GALLERY_ITEMS.map((item) => ({
+    ...item,
+    src: item.placeholder,
+    isUploaded: false
+  }));
+
+  const galleryCarousel = $('#galleryCarousel');
+  const galleryTrack = $('#galleryTrack');
+  const galleryMarkers = $('#galleryMarkers');
+  const galleryStatus = $('#galleryStatus');
+  const galleryPrevBtn = galleryCarousel?.querySelector('[data-direction="previous"]');
+  const galleryNextBtn = galleryCarousel?.querySelector('[data-direction="next"]');
+  const galleryPageGrid = $('#galleryPageGrid');
+
+  let settledIndex = 0;
+  let activeMarkerIndex = 0;
+  let pendingTargetIndex = null;
+  let pendingStartScrollLeft = null;
+  let isMarkerTrip = false;
+  let queuedDirection = null;
+  let settleTimer = null;
+  let scrollRafId = null;
+
+  const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const getSlides = () => (galleryTrack ? Array.from(galleryTrack.children) : []);
+  const getVisualSlides = () => getSlides().sort((a, b) => a.offsetLeft - b.offsetLeft);
+  const getCenterOffset = (slide) => {
+    if (!galleryTrack || !slide) return 0;
+    return (slide.offsetLeft + slide.offsetWidth / 2) - (galleryTrack.scrollLeft + galleryTrack.clientWidth / 2);
+  };
+  const getNearestSlide = () => {
+    const slides = getSlides();
+    if (!slides.length) return null;
+    let best = slides[0];
+    let minDist = Math.abs(getCenterOffset(best));
+    for (let i = 1; i < slides.length; i += 1) {
+      const dist = Math.abs(getCenterOffset(slides[i]));
+      if (dist < minDist) {
+        minDist = dist;
+        best = slides[i];
+      }
+    }
+    return best;
+  };
+
+  const updateActiveSlideUI = (activeIdx) => {
+    activeMarkerIndex = activeIdx;
+    getSlides().forEach((slide) => {
+      slide.classList.toggle('is-active', Number(slide.dataset.index) === activeIdx);
+    });
+    if (galleryMarkers) {
+      Array.from(galleryMarkers.children).forEach((marker) => {
+        const isCurrent = Number(marker.dataset.markerIndex) === activeIdx;
+        marker.setAttribute('aria-current', isCurrent ? 'true' : 'false');
+      });
+    }
+  };
+
+  const updateFiniteControlState = (currentIdx) => {
+    const total = galleryItems.length;
+    const shouldLoop = total >= 3;
+    if (!galleryPrevBtn || !galleryNextBtn) return;
+    if (shouldLoop) {
+      galleryPrevBtn.disabled = false;
+      galleryNextBtn.disabled = false;
+      return;
+    }
+    const prevDisabled = currentIdx <= 0;
+    const nextDisabled = currentIdx >= total - 1;
+    const activeEl = document.activeElement;
+    galleryPrevBtn.disabled = prevDisabled;
+    galleryNextBtn.disabled = nextDisabled;
+    if (prevDisabled && activeEl === galleryPrevBtn && !nextDisabled) {
+      galleryNextBtn.focus();
+    } else if (nextDisabled && activeEl === galleryNextBtn && !prevDisabled) {
+      galleryPrevBtn.focus();
+    }
+  };
+
+  const applyParking = (nextCurrent, anchorSlide, { lockOverflow = true } = {}) => {
+    if (!galleryTrack || !anchorSlide || galleryItems.length < 3) return;
+    const beforeLeft = anchorSlide.offsetLeft;
+    galleryTrack.style.scrollBehavior = 'auto';
+    galleryTrack.style.scrollSnapType = 'none';
+    if (lockOverflow) galleryTrack.style.overflowX = 'hidden';
+
+    if (nextCurrent === null) {
+      galleryTrack.style.setProperty('--current', 'initial');
+    } else {
+      galleryTrack.style.setProperty('--current', String(nextCurrent));
+    }
+
+    const diff = anchorSlide.offsetLeft - beforeLeft;
+    if (diff !== 0) {
+      galleryTrack.scrollLeft += diff;
+    }
+    galleryTrack.style.scrollSnapType = '';
+    galleryTrack.style.scrollBehavior = '';
+
+    if (lockOverflow) {
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          if (galleryTrack) galleryTrack.style.overflowX = '';
+        });
+      });
+    }
+  };
+
+  const announceSlide = (index) => {
+    if (!galleryStatus || !galleryItems[index]) return;
+    const ui = galleryUiText[currentLang];
+    const item = galleryItems[index];
+    galleryStatus.textContent = ui.statusText(index + 1, galleryItems.length, item.title[currentLang]);
+  };
+
+  const renderGalleryContent = ({ resetPosition = false } = {}) => {
+    const ui = galleryUiText[currentLang];
+    const total = galleryItems.length;
+    if (settledIndex >= total) settledIndex = 0;
+
+    if (galleryTrack && galleryMarkers) {
+      if (galleryCarousel) galleryCarousel.setAttribute('aria-label', ui.carouselLabel);
+      if (galleryPrevBtn) galleryPrevBtn.setAttribute('aria-label', ui.prevBtnLabel);
+      if (galleryNextBtn) galleryNextBtn.setAttribute('aria-label', ui.nextBtnLabel);
+      galleryTrack.setAttribute('aria-label', ui.trackLabel);
+      galleryMarkers.setAttribute('aria-label', ui.markersLabel);
+
+      galleryTrack.replaceChildren();
+      galleryMarkers.replaceChildren();
+
+      galleryItems.forEach((item, idx) => {
+        const titleText = item.title[currentLang];
+        const commentText = item.comment[currentLang];
+        const tagText = item.tag[currentLang];
+
+        // Carousel Slide (links directly to the photo on gallery.html)
+        const slide = document.createElement('div');
+        slide.className = 'gallery-slide';
+        slide.setAttribute('role', 'group');
+        slide.setAttribute('aria-roledescription', 'slide');
+        slide.setAttribute('aria-label', ui.slideLabel(idx + 1, total));
+        slide.dataset.index = String(idx);
+        slide.dataset.markerName = ui.markerLabel(idx + 1, titleText);
+
+        const cardLink = document.createElement('a');
+        cardLink.href = `gallery.html#photo-${item.slot}`;
+        cardLink.className = 'gallery-card';
+        cardLink.setAttribute('aria-label', `${titleText} — ${ui.openPhotoHint}`);
+
+        const media = document.createElement('div');
+        media.className = 'gallery-card__media';
+        const img = document.createElement('img');
+        img.src = item.src;
+        img.alt = titleText;
+        img.width = 800;
+        img.height = 600;
+        img.loading = 'lazy';
+        img.decoding = 'async';
+
+        const numBadge = document.createElement('span');
+        numBadge.className = 'gallery-card__num tabular';
+        numBadge.textContent = item.slot;
+
+        const tagBadge = document.createElement('span');
+        tagBadge.className = 'gallery-card__tag';
+        tagBadge.textContent = tagText;
+
+        media.append(img, numBadge, tagBadge);
+
+        const body = document.createElement('div');
+        body.className = 'gallery-card__body';
+        const h3 = document.createElement('h3');
+        h3.className = 'gallery-card__title';
+        h3.textContent = titleText;
+        const commentP = document.createElement('p');
+        commentP.className = 'gallery-card__comment';
+        commentP.textContent = commentText;
+        body.append(h3, commentP);
+
+        cardLink.append(media, body);
+        slide.appendChild(cardLink);
+        galleryTrack.appendChild(slide);
+
+        // Carousel Marker Button
+        const markerBtn = document.createElement('button');
+        markerBtn.type = 'button';
+        markerBtn.className = 'carousel-marker';
+        markerBtn.dataset.markerIndex = String(idx);
+        markerBtn.setAttribute('aria-label', ui.markerLabel(idx + 1, titleText));
+        markerBtn.setAttribute('aria-current', idx === settledIndex ? 'true' : 'false');
+        galleryMarkers.appendChild(markerBtn);
+      });
+
+      if (!CSS.supports('order: sibling-count()')) {
+        galleryTrack.style.setProperty('--children-count', String(total));
+      }
+
+      const slides = getSlides();
+      const targetSlide = slides[settledIndex] || slides[0];
+      if (targetSlide) {
+        if (total >= 3) {
+          applyParking(settledIndex, targetSlide, { lockOverflow: false });
+        } else {
+          galleryTrack.style.removeProperty('--current');
+        }
+        if (resetPosition) {
+          galleryTrack.style.scrollBehavior = 'auto';
+          galleryTrack.scrollLeft += getCenterOffset(targetSlide);
+          galleryTrack.style.scrollBehavior = '';
+        }
+      }
+      updateActiveSlideUI(settledIndex);
+      updateFiniteControlState(settledIndex);
+    }
+
+    if (galleryPageGrid) {
+      galleryPageGrid.replaceChildren();
+      galleryItems.slice(0, 10).forEach((item) => {
+        const titleText = item.title[currentLang];
+        const commentText = item.comment[currentLang];
+        const tagText = item.tag[currentLang];
+
+        const gridCard = document.createElement('article');
+        gridCard.className = 'gallery-grid-card';
+        gridCard.id = `photo-${item.slot}`;
+
+        const gridMedia = document.createElement('div');
+        gridMedia.className = 'gallery-grid-card__media';
+        const gridImg = document.createElement('img');
+        gridImg.src = item.src;
+        gridImg.alt = titleText;
+        gridImg.width = 800;
+        gridImg.height = 600;
+        gridImg.loading = 'lazy';
+        gridImg.decoding = 'async';
+        gridMedia.appendChild(gridImg);
+
+        const caption = document.createElement('div');
+        caption.className = 'gallery-grid-card__caption';
+        const meta = document.createElement('div');
+        meta.className = 'gallery-grid-card__meta';
+        const slotSpan = document.createElement('span');
+        slotSpan.className = 'tabular';
+        slotSpan.textContent = `#${item.slot}`;
+        const catSpan = document.createElement('span');
+        catSpan.textContent = tagText;
+        meta.append(slotSpan, catSpan);
+
+        const gridTitle = document.createElement('h2');
+        gridTitle.className = 'gallery-grid-card__title';
+        gridTitle.textContent = titleText;
+
+        const gridComment = document.createElement('p');
+        gridComment.className = 'gallery-grid-card__comment';
+        gridComment.textContent = commentText;
+
+        caption.append(meta, gridTitle, gridComment);
+        gridCard.append(gridMedia, caption);
+        galleryPageGrid.appendChild(gridCard);
+      });
+    }
+  };
+
+  const stepCarousel = (dir) => {
+    const slides = getSlides();
+    if (!slides.length || !galleryTrack) return;
+    if (isMarkerTrip) {
+      queuedDirection = dir;
+      return;
+    }
+
+    const visualSlides = getVisualSlides();
+    const refSlide = pendingTargetIndex !== null ? slides[pendingTargetIndex] : getNearestSlide();
+    const refVisIdx = Math.max(0, visualSlides.indexOf(refSlide));
+    const shouldLoop = slides.length >= 3;
+    const nextVisIdx = shouldLoop
+      ? (refVisIdx + dir + visualSlides.length) % visualSlides.length
+      : Math.max(0, Math.min(visualSlides.length - 1, refVisIdx + dir));
+    const targetSlide = visualSlides[nextVisIdx];
+    const targetIndex = Number(targetSlide.dataset.index);
+
+    pendingTargetIndex = targetIndex;
+    pendingStartScrollLeft = galleryTrack.scrollLeft;
+    updateActiveSlideUI(targetIndex);
+
+    const delta = getCenterOffset(targetSlide);
+    if (Math.abs(delta) < 1) {
+      handleCarouselSettle({ force: true });
+      return;
+    }
+    galleryTrack.scrollBy({
+      left: delta,
+      behavior: prefersReducedMotion() ? 'auto' : 'smooth'
+    });
+  };
+
+  const jumpToSlide = (targetIndex) => {
+    const slides = getSlides();
+    if (!galleryTrack || !slides[targetIndex]) return;
+    const shouldLoop = slides.length >= 3;
+
+    if (targetIndex === settledIndex && pendingTargetIndex === null) return;
+
+    if (shouldLoop) {
+      isMarkerTrip = true;
+      const anchor = getNearestSlide() || slides[settledIndex];
+      applyParking(null, anchor, { lockOverflow: false });
+    }
+
+    const targetSlide = slides[targetIndex];
+    pendingTargetIndex = targetIndex;
+    pendingStartScrollLeft = galleryTrack.scrollLeft;
+    updateActiveSlideUI(targetIndex);
+
+    const delta = getCenterOffset(targetSlide);
+    if (Math.abs(delta) < 1) {
+      handleCarouselSettle({ force: true });
+      return;
+    }
+    galleryTrack.scrollBy({
+      left: delta,
+      behavior: prefersReducedMotion() ? 'auto' : 'smooth'
+    });
+  };
+
+  function handleCarouselSettle({ force = false } = {}) {
+    if (!galleryTrack) return;
+    if (
+      !force &&
+      pendingTargetIndex !== null &&
+      pendingStartScrollLeft !== null &&
+      Math.abs(galleryTrack.scrollLeft - pendingStartScrollLeft) < 1
+    ) {
+      return;
+    }
+
+    const nearest = getNearestSlide();
+    if (!nearest) return;
+    const newIndex = Number(nearest.dataset.index);
+    const replayDir = queuedDirection;
+
+    pendingTargetIndex = null;
+    pendingStartScrollLeft = null;
+    isMarkerTrip = false;
+    queuedDirection = null;
+
+    if (galleryItems.length >= 3) {
+      applyParking(newIndex, nearest, { lockOverflow: replayDir === null });
+    }
+    updateActiveSlideUI(newIndex);
+    updateFiniteControlState(newIndex);
+
+    if (newIndex !== settledIndex) {
+      settledIndex = newIndex;
+      announceSlide(newIndex);
+    }
+
+    if (replayDir !== null) {
+      stepCarousel(replayDir);
+    }
+  }
+
+  if (galleryTrack) {
+    renderGalleryContent({ resetPosition: true });
+
+    galleryPrevBtn?.addEventListener('click', () => stepCarousel(-1));
+    galleryNextBtn?.addEventListener('click', () => stepCarousel(1));
+
+    galleryMarkers?.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-marker-index]');
+      if (!btn) return;
+      jumpToSlide(Number(btn.dataset.markerIndex));
+    });
+
+    galleryTrack.addEventListener(
+      'scroll',
+      () => {
+        if (pendingTargetIndex === null) {
+          if (scrollRafId === null) {
+            scrollRafId = requestAnimationFrame(() => {
+              scrollRafId = null;
+              const nearest = getNearestSlide();
+              if (nearest) {
+                const idx = Number(nearest.dataset.index);
+                if (idx !== activeMarkerIndex) {
+                  updateActiveSlideUI(idx);
+                }
+              }
+            });
+          }
+        }
+        if (!('onscrollend' in window)) {
+          clearTimeout(settleTimer);
+          settleTimer = setTimeout(handleCarouselSettle, 120);
+        }
+      },
+      { passive: true }
+    );
+
+    if ('onscrollend' in window) {
+      galleryTrack.addEventListener('scrollend', handleCarouselSettle);
+    }
+
+    window.addEventListener('resize', () => {
+      const currentSlide = getSlides()[settledIndex];
+      if (currentSlide && pendingTargetIndex === null) {
+        galleryTrack.style.scrollBehavior = 'auto';
+        galleryTrack.scrollLeft += getCenterOffset(currentSlide);
+        galleryTrack.style.scrollBehavior = '';
+      }
+    });
+  }
+
+  onLanguageChanged = () => {
+    renderGalleryContent({ resetPosition: false });
+  };
+
+  if (galleryPageGrid) {
+    renderGalleryContent({ resetPosition: false });
+  }
+
+  /* Load user photos from assets/gallery/ (0001..0010) via server manifest */
+  (async () => {
+    try {
+      const resp = await fetch('./gallery-manifest.json', { cache: 'no-store' });
+      if (!resp.ok) return;
+      const manifest = await resp.json();
+      const uploadedMap = manifest?.items && typeof manifest.items === 'object' ? manifest.items : {};
+      const customCaptions = manifest?.captions && typeof manifest.captions === 'object' ? manifest.captions : {};
+      const uploadedCount = Object.keys(uploadedMap).length;
+
+      if (uploadedCount === 0 && Object.keys(customCaptions).length === 0) return;
+
+      const merged = DEFAULT_GALLERY_ITEMS.map((base) => {
+        const cap = customCaptions[base.slot] || {};
+        const uploadedSrc = uploadedMap[base.slot];
+        return {
+          slot: base.slot,
+          placeholder: base.placeholder,
+          src: uploadedSrc || base.placeholder,
+          isUploaded: Boolean(uploadedSrc),
+          tag: {
+            hi: cap.tag?.hi || base.tag.hi,
+            en: cap.tag?.en || base.tag.en
+          },
+          title: {
+            hi: cap.title?.hi || base.title.hi,
+            en: cap.title?.en || base.title.en
+          },
+          comment: {
+            hi: cap.comment?.hi || base.comment.hi,
+            en: cap.comment?.en || base.comment.en
+          }
+        };
+      });
+
+      galleryItems = uploadedCount >= 5 ? merged.filter((item) => item.isUploaded) : merged;
+      settledIndex = 0;
+      renderGalleryContent({ resetPosition: true });
+    } catch {
+      /* Static fallback already rendered */
+    }
+  })();
 
   /* Scroll Reveal Observer */
   const revealItems = $$('.reveal');
