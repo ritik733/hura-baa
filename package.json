@@ -5,6 +5,7 @@
   "description": "Hura Ba Gau Seva Sansthan static web application",
   "main": "server.js",
   "scripts": {
+    "build": "node scripts/gallery-manifest.js",
     "start": "node server.js",
     "dev": "node server.js"
   }

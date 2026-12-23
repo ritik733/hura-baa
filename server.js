@@ -2,6 +2,8 @@ const http = require('node:http');
 const fs = require('node:fs');
 const path = require('node:path');
 
+const { buildGalleryManifest } = require('./scripts/gallery-manifest');
+
 const ROOT_DIR = __dirname;
 const HOST = process.env.HOST || '127.0.0.1';
 const REQUESTED_PORT = process.env.PORT ? Number(process.env.PORT) : null;
@@ -22,50 +24,6 @@ const MIME_TYPES = {
   '.avif': 'image/avif',
   '.woff2': 'font/woff2',
 };
-
-const GALLERY_DIR = path.join(ROOT_DIR, 'assets', 'gallery');
-const GALLERY_FILE_RE = /^(00(?:0[1-9]|10))\.(jpg|jpeg|png|webp|avif)$/i;
-
-/**
- * Scan assets/gallery for numbered images (0001..0010) and optional captions.json.
- */
-function buildGalleryManifest(callback) {
-  fs.readdir(GALLERY_DIR, (dirErr, entries) => {
-    const items = {};
-    if (!dirErr && Array.isArray(entries)) {
-      const sorted = [...entries].sort((a, b) => a.localeCompare(b));
-      for (const entry of sorted) {
-        const match = entry.match(GALLERY_FILE_RE);
-        if (match) {
-          const slot = match[1];
-          if (!items[slot]) {
-            items[slot] = `assets/gallery/${entry}`;
-          }
-        }
-      }
-    }
-
-    const captionsPath = path.join(GALLERY_DIR, 'captions.json');
-    fs.readFile(captionsPath, 'utf8', (capErr, rawCaptions) => {
-      let captions = {};
-      if (!capErr && rawCaptions) {
-        try {
-          const parsed = JSON.parse(rawCaptions);
-          if (parsed && typeof parsed === 'object') {
-            captions = parsed;
-          }
-        } catch {
-          captions = {};
-        }
-      }
-      callback({
-        items,
-        count: Object.keys(items).length,
-        captions,
-      });
-    });
-  });
-}
 
 /**
  * Resolve a request URL path safely inside ROOT_DIR, or return null if invalid.
@@ -96,7 +54,7 @@ const server = http.createServer((req, res) => {
 
   const reqPathname = (req.url || '/').split('?')[0];
   if (reqPathname === '/gallery-manifest.json') {
-    buildGalleryManifest((manifest) => {
+    buildGalleryManifest(ROOT_DIR, (manifest) => {
       const payload = JSON.stringify(manifest);
       res.writeHead(200, {
         'Content-Type': 'application/json; charset=utf-8',
