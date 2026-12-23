@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="हुरा बा गौ सेवा संस्थान, करजू, जिला प्रतापगढ़ (राजस्थान) — 2015 से 400+ गौवंश की निःस्वार्थ सेवा। 80G आयकर छूट प्राप्त संस्थान। गौ सेवार्थ दान करें।" />
+  <meta name="theme-color" content="#8F1D21" />
+  <title>हुरा बा गौ सेवा संस्थान | करजू, प्रतापगढ़ (राज.) — गौ सेवा राष्ट्र सेवा</title>
+
+  <!-- Crisp classical Devanagari + modern sans pairing -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a href="#main-content" class="skip-link" data-i18n="skip">मुख्य विषय पर जाएँ</a>
+
+  <!-- Top Sacred Registration & 80G Trust Strip -->
+  <div class="trust-bar" role="region" aria-label="संस्थान पंजीकरण विवरण">
+    <div class="container trust-bar__inner">
+      <div class="trust-bar__left">
+        <span class="trust-motto">॥ गौ सेवा राष्ट्र सेवा ॥</span>
+        <span class="trust-sep" aria-hidden="true">•</span>
+        <span class="trust-item"><span data-i18n="regLabel">रजि. नं.</span>: <strong>25/प्रतापगढ़/2015-16</strong></span>
+      </div>
+      <div class="trust-bar__right">
+        <span class="trust-badge">
+          <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" width="14" height="14">
+            <path fill-rule="evenodd" d="M10 1.5l6.5 2.6v5.1c0 4.2-2.7 7.8-6.5 9.3-3.8-1.5-6.5-5.1-6.5-9.3V4.1L10 1.5zm3.3 6.2a.75.75 0 00-1.1-1L9 10.1 7.8 8.9a.75.75 0 00-1.1 1l1.8 1.8a.75.75 0 001.1 0l3.7-4z" clip-rule="evenodd" />
+          </svg>
+          <span><span data-i18n="taxShort">80G छूट प्राप्त</span>: <strong class="tabular">AABTH9221MF2024101</strong></span>
+        </span>
+        <div class="lang-switch" role="group" aria-label="भाषा चुनें / Language">
+          <button type="button" class="lang-btn is-active" data-lang="hi" aria-pressed="true">हिंदी</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Primary Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a href="#home" class="brand" aria-label="हुरा बा गौ सेवा संस्थान मुख्य पृष्ठ">
+        <img src="assets/logo.png" alt="हुरा बा गौ सेवा संस्थान का आधिकारिक प्रतीक चिह्न" class="brand__logo" width="52" height="52" />
+        <div class="brand__text">
+          <span class="brand__name" data-i18n="brandName">हुरा बा गौ सेवा संस्थान</span>
+          <span class="brand__sub" data-i18n="brandSub">करजू, जिला प्रतापगढ़ (राजस्थान) • स्था. 2015</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="मुख्य नेविगेशन">
+        <a href="#about" data-i18n="navAbout">परिचय</a>
+        <a href="#seva" data-i18n="navSeva">गौ सेवा</a>
+        <a href="#donate" data-i18n="navDonate">दान व 80G</a>
+        <a href="#festivals" data-i18n="navFestivals">वार्षिक पर्व</a>
+        <a href="#committee" data-i18n="navCommittee">कार्यकारिणी</a>
+        <a href="#contact" data-i18n="navContact">सम्पर्क</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#donate" class="btn btn--saffron btn--sm" data-i18n="ctaDonateNav">दान करें</a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="मेनू खोलें">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav class="mobile-drawer__nav" aria-label="मोबाइल नेविगेशन">
+        <a href="#about" data-i18n="navAbout">परिचय</a>
+        <a href="#seva" data-i18n="navSeva">गौ सेवा</a>
+        <a href="#donate" data-i18n="navDonate">दान व 80G</a>
+        <a href="#festivals" data-i18n="navFestivals">वार्षिक पर्व</a>
+        <a href="#committee" data-i18n="navCommittee">कार्यकारिणी</a>
+        <a href="#faq" data-i18n="navFaq">सामान्य प्रश्न</a>
+        <a href="#contact" data-i18n="navContact">सम्पर्क</a>
+      </nav>
+      <div class="mobile-drawer__actions">
+        <a href="#donate" class="btn btn--saffron btn--block" data-i18n="ctaDonateHero">गौ सेवार्थ दान करें</a>
+        <a href="https://wa.me/918905912191?text=%E0%A4%9C%E0%A4%AF%20%E0%A4%97%E0%A5%8C%20%E0%A4%AE%E0%A4%BE%E0%A4%A4%E0%A4%BE%21%20%E0%A4%AE%E0%A5%88%E0%A4%82%20%E0%A4%B9%E0%A5%81%E0%A4%B0%E0%A4%BE%20%E0%A4%AC%E0%A4%BE%20%E0%A4%97%E0%A5%8C%20%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%20%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BE%E0%A4%A8%20%E0%A4%95%E0%A5%80%20%E0%A4%97%E0%A5%8C%20%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%20%E0%A4%B5%20%E0%A4%A6%E0%A4%BE%E0%A4%A8%20%E0%A4%95%E0%A5%87%20%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%A4%E0%A4%BE%2F%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%A4%E0%A5%80%20%E0%A4%B9%E0%A5%82%E0%A4%81%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--block">
+          <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 01-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 012.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
+          <span data-i18n="ctaWhatsapp">व्हाट्सएप पर जुड़ें</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO: Featuring the exact uploaded photo of the Gau Sevak & two calves unobstructed -->
+    <section class="hero" id="home" aria-label="मुख्य बैनर">
+      <div class="hero__media" role="presentation">
+        <img
+          src="assets/hero-gausevak.jpg"
+          alt="हुरा बा गौ सेवा संस्थान के समर्पित गौ सेवक दो प्यारे बछड़ों के साथ प्रेमपूर्वक सेवा करते हुए"
+          class="hero__img"
+        />
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <div class="hero__text-box">
+          <div class="hero__eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span data-i18n="heroEyebrow">॥ जय गौ माता ॥ • स्थापना वर्ष 2015 • 80G प्रमाणित</span>
+          </div>
+
+          <h1 class="hero__title" data-i18n="heroTitle">हुरा बा गौ सेवा संस्थान</h1>
+
+          <p class="hero__subtitle" data-i18n="heroSubtitle">
+            400 या इससे अधिक गौवंश का पावन आश्रय — करजू, जिला प्रतापगढ़ (राजस्थान)।
+            “गौ माता की सेवा साक्षात् परमात्मा की सेवा के समान है।”
+          </p>
+
+          <div class="hero__actions">
+            <a href="#donate" class="btn btn--saffron btn--lg">
+              <span data-i18n="ctaDonateHero">गौ सेवार्थ दान करें</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="https://wa.me/918905912191?text=%E0%A4%9C%E0%A4%AF%20%E0%A4%97%E0%A5%8C%20%E0%A4%AE%E0%A4%BE%E0%A4%A4%E0%A4%BE%21%20%E0%A4%AE%E0%A5%88%E0%A4%82%20%E0%A4%B9%E0%A5%81%E0%A4%B0%E0%A4%BE%20%E0%A4%AC%E0%A4%BE%20%E0%A4%97%E0%A5%8C%20%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%20%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BE%E0%A4%A8%20%E0%A4%95%E0%A5%80%20%E0%A4%97%E0%A5%8C%20%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%B8%E0%A4%B9%E0%A4%AF%E0%A5%8B%E0%A4%97%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A4%BE%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%A4%E0%A4%BE%2F%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%A4%E0%A5%80%20%E0%A4%B9%E0%A5%82%E0%A4%81%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--lg">
+              <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 01-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 012.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
+              <span data-i18n="ctaWhatsappHero">व्हाट्सएप: 8905912191</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Heritage Impact Metrics Strip -->
+    <section class="stats-strip" aria-label="संस्थान के मुख्य आंकड़े">
+      <div class="container stats-strip__grid">
+        <div class="stat-item">
+          <span class="stat-item__value tabular">400+</span>
+          <span class="stat-item__label" data-i18n="stat1">संरक्षित गौवंश</span>
+          <span class="stat-item__en">Sheltered Cows &amp; Calves</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__value tabular">2015</span>
+          <span class="stat-item__label" data-i18n="stat2">स्थापना वर्ष</span>
+          <span class="stat-item__en">Serving Since 2015</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__value">80G</span>
+          <span class="stat-item__label" data-i18n="stat3">आयकर छूट प्राप्त</span>
+          <span class="stat-item__en">Income Tax Exempted</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__value tabular">4+</span>
+          <span class="stat-item__label" data-i18n="stat4">वार्षिक पावन पर्व</span>
+          <span class="stat-item__en">Annual Festivals &amp; Yajna</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Sacred Mission -->
+    <section class="section section--ivory" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Left: Authentic Heritage Trust Plaque -->
+          <div class="heritage-plaque reveal">
+            <div class="heritage-plaque__top">
+              <img src="assets/kalash.png" alt="मंगल कलश ॐ प्रतीक" class="heritage-plaque__kalash" width="84" height="112" />
+              <img src="assets/logo.png" alt="हुरा बा गौ सेवा संस्थान लोगो" class="heritage-plaque__logo" width="96" height="96" />
+            </div>
+            <p class="heritage-plaque__motto">॥ गौ सेवा राष्ट्र सेवा ॥</p>
+            <h3 class="heritage-plaque__name">हुरा बा गौ सेवा संस्थान</h3>
+            <p class="heritage-plaque__est" data-i18n="plaqueEst">स्थापना वर्ष 2015 • पंजीकृत गौ सेवा ट्रस्ट</p>
+
+            <dl class="heritage-meta">
+              <div class="heritage-meta__row">
+                <dt data-i18n="regFull">पंजीयन संख्या / Reg. No.</dt>
+                <dd>
+                  <span class="tabular">25/प्रतापगढ़/2015-16</span>
+                  <button type="button" class="copy-chip" data-copy="25/प्रतापगढ़/2015-16" aria-label="पंजीयन संख्या कॉपी करें">कॉपी</button>
+                </dd>
+              </div>
+              <div class="heritage-meta__row">
+                <dt data-i18n="taxFull">80G प्रमाण पत्र क्रमांक</dt>
+                <dd>
+                  <span class="tabular">AABTH9221MF2024101</span>
+                  <button type="button" class="copy-chip" data-copy="AABTH9221MF2024101" aria-label="80G क्रमांक कॉपी करें">कॉपी</button>
+                </dd>
+              </div>
+              <div class="heritage-meta__row">
+                <dt data-i18n="addrShort">स्थान / Location</dt>
+                <dd>करजू, वाया- बड़ीसादड़ी, तह. छोटीसादड़ी, जिला-प्रतापगढ़ (राज.) 312403</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Right: Heartfelt Mission Story -->
+          <div class="about-copy reveal">
+            <p class="section-eyebrow" data-i18n="aboutEyebrow">हमारा परिचय एवं संकल्प</p>
+            <h2 class="section-title" data-i18n="aboutTitle">तन, मन और धन से समर्पित निस्वार्थ गौ सेवा</h2>
+            <p class="about-lead" data-i18n="aboutP1">
+              ग्राम करजू (प्रतापगढ़, राजस्थान) में वर्ष 2015 से संचालित <strong>हुरा बा गौ सेवा संस्थान</strong>
+              आश्रयहीन, वृद्ध एवं घायल गौवंश को सुरक्षित आश्रय, स्वच्छ जल, पौष्टिक चारा और प्रेमपूर्ण देखभाल
+              प्रदान करने हेतु समर्पित है।
+            </p>
+            <p class="body-text" data-i18n="aboutP2">
+              आपके एवं समाज के उदार भामाशाहों के सहयोग से आज संस्थान में <strong>400 या इससे अधिक गौवंश</strong>
+              की नियमित सेवा संभव हो पा रही है। संस्थान <strong>धारा 80G</strong> के तहत पंजीकृत है, जिससे
+              आयकरदाता अपने दान पर नियमानुसार आयकर छूट प्राप्त कर सकते हैं।
+            </p>
+
+            <blockquote class="sacred-quote">
+              <p data-i18n="quoteText">“गौ माता की कृपा आप एवं आपके परिवार पर सदैव बनी रहे, ईश्वरीय कृपा से आप इसी तरह दान-पुण्य करते रहें। गौ माता की सेवा साक्षात् परमात्मा की सेवा के समान है।”</p>
+              <footer data-i18n="quoteFooter">— हुरा बा गौ सेवा संस्थान परिवार, करजू</footer>
+            </blockquote>
+
+            <!-- Campaign Highlight from official Aabhar-Patra -->
+            <div class="muhim-banner">
+              <div class="muhim-banner__body">
+                <span class="muhim-tag" data-i18n="muhimTag">गौ शाला की विशेष मुहिम</span>
+                <p data-i18n="muhimText"><strong>जन्मदिन व शुभ कार्य पर गौमाता को लापसी, गुड़ व हरी घास का भोग लगाकर मनायें।</strong></p>
+              </div>
+              <a href="https://wa.me/918905912191?text=%E0%A4%9C%E0%A4%AF%20%E0%A4%97%E0%A5%8C%20%E0%A4%AE%E0%A4%BE%E0%A4%A4%E0%A4%BE%21%20%E0%A4%AE%E0%A5%88%E0%A4%82%20%E0%A4%9C%E0%A4%A8%E0%A5%8D%E0%A4%AE%E0%A4%A6%E0%A4%BF%E0%A4%A8%20%2F%20%E0%A4%B6%E0%A5%81%E0%A4%AD%20%E0%A4%85%E0%A4%B5%E0%A4%B8%E0%A4%B0%20%E0%A4%AA%E0%A4%B0%20%E0%A4%97%E0%A5%8C%E0%A4%AE%E0%A4%BE%E0%A4%A4%E0%A4%BE%20%E0%A4%95%E0%A5%8B%20%E0%A4%B2%E0%A4%BE%E0%A4%AA%E0%A4%B8%E0%A5%80%2C%20%E0%A4%97%E0%A5%81%E0%A4%A1%E0%A4%BC%20%E0%A4%B5%20%E0%A4%B9%E0%A4%B0%E0%A5%80%20%E0%A4%98%E0%A4%BE%E0%A4%B8%20%E0%A4%95%E0%A4%BE%20%E0%A4%AD%E0%A5%8B%E0%A4%97%20%E0%A4%B2%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%A8%E0%A4%BE%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%A4%E0%A4%BE%2F%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%A4%E0%A5%80%20%E0%A4%B9%E0%A5%82%E0%A4%81%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="btn btn--outline-maroon btn--sm" data-i18n="muhimBtn">भोग बुक करें</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seva Initiatives & Photo Gallery -->
+    <section class="section section--sand" id="seva">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow" data-i18n="sevaEyebrow">हमारी प्रमुख सेवाएँ</p>
+          <h2 class="section-title" data-i18n="sevaTitle">आपका हर सहयोग गौवंश का जीवन संवारता है</h2>
+          <p class="section-desc" data-i18n="sevaDesc">
+            संस्थान में प्रतिदिन चारा, पोषण, सुरक्षित आश्रय और सांस्कृतिक पर्वों का नियमित आयोजन किया जाता है।
+            अपनी श्रद्धा अनुसार किसी भी सेवा संकल्प से जुड़ें।
+          </p>
+        </div>
+
+        <div class="seva-grid">
+          <article class="seva-card reveal">
+            <div class="seva-art seva-art--fodder" aria-hidden="true">
+              <span class="seva-art__num">०१</span>
+              <div class="seva-art__arch">
+                <svg viewBox="0 0 88 88" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="76" height="76">
+                  <path d="M44 74V34" />
+                  <path d="M44 62c-12-2-20-10-22-22 12 2 20 10 22 22z" />
+                  <path d="M44 54c12-2 20-10 22-22-12 2-20 10-22 22z" />
+                  <path d="M44 40c-9-4-14-12-12-22 8 5 13 13 12 22z" />
+                  <path d="M44 40c9-4 14-12 12-22-8 5-13 13-12 22z" />
+                  <path d="M22 74h44" stroke-width="2.2" />
+                  <path d="M28 74c3 6 29 6 32 0" />
+                </svg>
+              </div>
+              <span class="seva-art__tag">दैनिक पोषण एवं भोग</span>
+            </div>
+            <div class="seva-card__body">
+              <h3 data-i18n="seva1Title">लापसी, गुड़ व हरा चारा सेवा</h3>
+              <p data-i18n="seva1Desc">गौवंश को प्रतिदिन ताजी हरी घास, पौष्टिक सूखा चारा एवं जन्मदिन व शुभ अवसरों पर लापसी व गुड़ का भोग अर्पित किया जाता है।</p>
+              <a href="#donate" class="text-link" data-select-amount="1100" data-select-purpose="जन्मदिन / शुभ अवसर लापसी भोग" data-i18n="seva1Cta">₹1,100 से भोग सेवा करें →</a>
+            </div>
+          </article>
+
+          <article class="seva-card reveal">
+            <div class="seva-art seva-art--shelter" aria-hidden="true">
+              <span class="seva-art__num">०२</span>
+              <div class="seva-art__arch seva-art__arch--logo">
+                <img src="assets/logo.png" alt="" width="88" height="88" />
+              </div>
+              <span class="seva-art__tag">सुरक्षित आश्रय • 400+ गौवंश</span>
+            </div>
+            <div class="seva-card__body">
+              <h3 data-i18n="seva2Title">400+ गौवंश आश्रय व संरक्षण</h3>
+              <p data-i18n="seva2Desc">बेसहारा, वृद्ध और बीमार गौवंश के लिए स्वच्छ छायादार शेड, पेयजल व्यवस्था और समय-समय पर स्वास्थ्य देखभाल की निरंतर सेवा।</p>
+              <a href="#donate" class="text-link" data-select-amount="5100" data-select-purpose="गौवंश आश्रय व मासिक चारा सहयोग" data-i18n="seva2Cta">₹5,100 से मासिक सहयोग करें →</a>
+            </div>
+          </article>
+
+          <article class="seva-card reveal">
+            <div class="seva-art seva-art--festival" aria-hidden="true">
+              <span class="seva-art__num">०३</span>
+              <div class="seva-art__arch seva-art__arch--kalash">
+                <img src="assets/kalash.png" alt="" width="70" height="94" />
+              </div>
+              <span class="seva-art__tag">सनातन पर्व व यज्ञ</span>
+            </div>
+            <div class="seva-card__body">
+              <h3 data-i18n="seva3Title">गौ पूजन, यज्ञ व वार्षिक उत्सव</h3>
+              <p data-i18n="seva3Desc">प्रतिवर्ष श्रीकृष्ण जन्माष्टमी, गोवर्धन पूजा, गायत्री यज्ञ और मकर संक्रांति के पावन अवसर पर सनातन परंपरा से पूजन एवं भंडारे।</p>
+              <a href="#donate" class="text-link" data-select-amount="2100" data-select-purpose="वार्षिक पर्व एवं गौ पूजन सहयोग" data-i18n="seva3Cta">₹2,100 से पर्व में जुड़ें →</a>
+            </div>
+          </article>
+        </div>
+        <p class="gallery-note" data-i18n="galleryNote">
+          * प्रस्तावना नोट: स्वीकृति के उपरांत इस खंड में संस्थान की वास्तविक गौशाला सेवा गैलरी व दैनिक फोटो जोड़े जा सकते हैं।
+        </p>
+      </div>
+    </section>
+
+    <!-- FLAGSHIP BILINGUAL DONATION & 80G SECTION -->
+    <section class="section section--donate" id="donate" aria-labelledby="donateHeading">
+      <!-- Royal Navy 80G Appeal Banner echoing Image 4 -->
+      <div class="container">
+        <div class="donate-hero reveal">
+          <div class="donate-hero__content">
+            <span class="donate-pill">
+              <svg viewBox="0 0 20 20" fill="currentColor" width="15" height="15" aria-hidden="true">
+                <path fill-rule="evenodd" d="M10 1.5l6.5 2.6v5.1c0 4.2-2.7 7.8-6.5 9.3-3.8-1.5-6.5-5.1-6.5-9.3V4.1L10 1.5zm3.3 6.2a.75.75 0 00-1.1-1L9 10.1 7.8 8.9a.75.75 0 00-1.1 1l1.8 1.8a.75.75 0 001.1 0l3.7-4z" clip-rule="evenodd" />
+              </svg>
+              80G आयकर छूट प्राप्त • Section 80G Tax Exempted
+            </span>
+            <h2 id="donateHeading" class="donate-hero__title">
+              <span class="bi-hi">गौ सेवार्थ दान करें एवं पुण्य लाभ प्राप्त करें</span>
+              <span class="bi-en donate-hero__title-en">Donate for Gau Seva &amp; Avail 80G Tax Benefit</span>
+            </h2>
+            <p class="donate-hero__sub" data-bi="both">
+              <span class="bi-hi">जो भक्त आयकर के दायरे में आ रहे हैं, वे अपनी आय का कुछ अंश गौ सेवार्थ दान कर 80G छूट एवं गौ माता का आशीर्वाद प्राप्त करें।</span>
+              <span class="bi-en">Devotees and taxpayers can contribute towards sheltering 400+ cows &amp; calves and claim Income Tax exemption under Section 80G (Reg. No.: <strong>AABTH9221MF2024101</strong>).</span>
+            </p>
+          </div>
+
+          <!-- Donation Section Bilingual Display Switch -->
+          <div class="bi-toggle" role="tablist" aria-label="दान विवरण भाषा / Donation info language">
+            <button type="button" class="bi-toggle__btn is-active" data-bi-mode="both" role="tab" aria-selected="true">हिंदी + EN</button>
+            <button type="button" class="bi-toggle__btn" data-bi-mode="hi" role="tab" aria-selected="false">केवल हिंदी</button>
+            <button type="button" class="bi-toggle__btn" data-bi-mode="en" role="tab" aria-selected="false">English Only</button>
+          </div>
+        </div>
+
+        <!-- Crystal-Clear 3-Step Donor Guide (Bilingual) -->
+        <ol class="steps-row reveal" aria-label="दान करने के 3 आसान चरण">
+          <li class="step-card">
+            <span class="step-num">1</span>
+            <div>
+              <strong class="bi-hi">QR स्कैन करें या बैंक ट्रांसफर करें</strong>
+              <strong class="bi-en">Scan QR Code or Bank Transfer</strong>
+              <span class="bi-hi">PhonePe, Google Pay, Paytm, BHIM या NEFT/IMPS से राशि भेजें।</span>
+              <span class="bi-en">Pay easily using any UPI app or direct bank transfer below.</span>
+            </div>
+          </li>
+          <li class="step-card">
+            <span class="step-num">2</span>
+            <div>
+              <strong class="bi-hi">व्हाट्सएप पर स्क्रीनशॉट भेजें</strong>
+              <strong class="bi-en">Send Screenshot on WhatsApp</strong>
+              <span class="bi-hi">भुगतान के बाद <strong class="tabular">8905912191</strong> पर स्क्रीनशॉट व अपना नाम भेजें।</span>
+              <span class="bi-en">Share payment screenshot &amp; donor details to <strong class="tabular">8905912191</strong>.</span>
+            </div>
+          </li>
+          <li class="step-card">
+            <span class="step-num">3</span>
+            <div>
+              <strong class="bi-hi">आधिकारिक 80G रसीद प्राप्त करें</strong>
+              <strong class="bi-en">Receive Official 80G Receipt</strong>
+              <span class="bi-hi">पुष्टि के उपरांत संस्थान द्वारा आभार-पत्र व 80G रसीद भेजी जाएगी।</span>
+              <span class="bi-en">After verification, receive your official thank-you &amp; 80G tax receipt.</span>
+            </div>
+          </li>
+        </ol>
+
+        <!-- Interactive Seva Amount Selector -->
+        <div class="amount-panel reveal">
+          <div class="amount-panel__head">
+            <div>
+              <h3 class="bi-hi">सहयोग राशि चुनें (सेवा संकल्प)</h3>
+              <h3 class="bi-en">Select Your Seva Contribution Amount</h3>
+            </div>
+            <p class="amount-impact" id="amountImpact" aria-live="polite">
+              <strong class="tabular">₹1,100</strong> —
+              <span class="bi-hi">जन्मदिन या शुभ अवसर पर लापसी, गुड़ व हरी घास भोग सेवा।</span>
+              <span class="bi-en">Special Lapsi, Jaggery &amp; Green Grass Bhog for cows.</span>
+            </p>
+          </div>
+
+          <div class="amount-chips" role="group" aria-label="दान राशि विकल्प">
+            <button type="button" class="amount-chip" data-amount="501" data-hi="एक दिन का गुड़ व हरी घास भोग सेवा।" data-en="One-day fresh green grass &amp; jaggery feeding.">₹501</button>
+            <button type="button" class="amount-chip is-selected" data-amount="1100" data-hi="जन्मदिन या शुभ अवसर पर लापसी, गुड़ व हरी घास भोग सेवा।" data-en="Special Lapsi, Jaggery &amp; Green Grass Bhog for cows.">₹1,100</button>
+            <button type="button" class="amount-chip" data-amount="2100" data-hi="गौवंश चारा, पानी एवं वार्षिक पर्व सहयोग।" data-en="Fodder support &amp; annual festival seva contribution.">₹2,100</button>
+            <button type="button" class="amount-chip" data-amount="5100" data-hi="मासिक गौ सेवा एवं स्वास्थ्य देखभाल संकल्प।" data-en="Monthly fodder &amp; medical care support for sheltered cows.">₹5,100</button>
+            <button type="button" class="amount-chip" data-amount="11000" data-hi="विशेष गौशाला संरक्षण एवं शेड सहयोग दान।" data-en="Major shelter maintenance &amp; 400+ cattle care support.">₹11,000</button>
+            <button type="button" class="amount-chip" data-amount="21000" data-hi="महादान — चारा भंडारण एवं उत्सव संरक्षण।" data-en="Patron contribution for fodder stock &amp; festival seva.">₹21,000</button>
+            <label class="amount-custom">
+              <span>₹</span>
+              <input type="number" id="customAmount" min="1" step="1" placeholder="अन्य राशि / Custom" aria-label="अपनी इच्छानुसार राशि लिखें / Enter custom amount" />
+            </label>
+          </div>
+        </div>
+
+        <!-- Main Payment Methods: Official QR + Both Bank Accounts -->
+        <div class="payment-grid reveal">
+          <!-- Left: Official QR Code Card -->
+          <div class="pay-card pay-card--qr">
+            <div class="pay-card__header">
+              <span class="pay-badge">UPI / QR SCAN</span>
+              <h3 class="bi-hi">स्कैन कर तुरंत दान करें</h3>
+              <h3 class="bi-en">Scan &amp; Pay Instantly via UPI</h3>
+            </div>
+
+            <div class="qr-frame">
+              <button type="button" class="qr-zoom-btn" id="openQrModal" aria-label="QR कोड बड़ा करके देखें">
+                <img src="assets/donation-qr.png" alt="हुरा बा गौ सेवा संस्थान का आधिकारिक UPI दान QR कोड" width="248" height="248" />
+                <span class="qr-zoom-hint">
+                  <span class="bi-hi">बड़ा देखने के लिए क्लिक करें</span>
+                  <span class="bi-en">Tap to zoom</span>
+                </span>
+              </button>
+            </div>
+
+            <p class="upi-apps" aria-label="स्वीकृत UPI ऐप्स">
+              <span>PhonePe</span>
+              <span>Google Pay</span>
+              <span>Paytm</span>
+              <span>BHIM UPI</span>
+            </p>
+
+            <div class="qr-actions">
+              <button type="button" class="btn btn--outline-navy btn--sm" id="zoomQrBtn">
+                <span class="bi-hi">QR बड़ा देखें</span>
+                <span class="bi-en">Zoom QR</span>
+              </button>
+              <a href="assets/donation-qr.png" download="Hura-Ba-Gaushala-Donation-QR.png" class="btn btn--navy btn--sm">
+                <span class="bi-hi">QR डाउनलोड करें</span>
+                <span class="bi-en">Download QR</span>
+              </a>
+            </div>
+
+            <div class="qr-wa-note">
+              <span class="bi-hi">भुगतान का स्क्रीनशॉट <strong class="tabular">8905912191</strong> व्हाट्सएप पर भेजकर अपनी रसीद प्राप्त करें।</span>
+              <span class="bi-en">After payment, send screenshot on WhatsApp <strong>8905912191</strong> to receive your official receipt.</span>
+            </div>
+          </div>
+
+          <!-- Right: Both Official Bank Accounts + 80G Details -->
+          <div class="pay-card pay-card--banks">
+            <div class="pay-card__header">
+              <span class="pay-badge pay-badge--gold">NEFT / RTGS / IMPS</span>
+              <h3 class="bi-hi">बैंक खाते में सीधा दान करें</h3>
+              <h3 class="bi-en">Direct Bank Transfer Details</h3>
+            </div>
+
+            <!-- Bank 1: BRGB -->
+            <div class="bank-box">
+              <div class="bank-box__title">
+                <span class="bank-num">1</span>
+                <div>
+                  <strong class="bi-hi">बड़ौदा राजस्थान क्षेत्रीय ग्रामीण बैंक (शाखा - करजू)</strong>
+                  <span class="bi-en">Baroda Rajasthan Kshetriya Gramin Bank — Karju Branch</span>
+                </div>
+              </div>
+              <dl class="bank-rows">
+                <div class="bank-row">
+                  <dt><span class="bi-hi">खाता नाम</span><span class="bi-en">Account Name</span></dt>
+                  <dd>
+                    <span>हुरा बा गौ सेवा संस्थान</span>
+                    <button type="button" class="copy-btn" data-copy="हुरा बा गौ सेवा संस्थान">कॉपी / Copy</button>
+                  </dd>
+                </div>
+                <div class="bank-row">
+                  <dt><span class="bi-hi">खाता संख्या</span><span class="bi-en">Account No.</span></dt>
+                  <dd>
+                    <strong class="tabular mono-val">47530100000002</strong>
+                    <button type="button" class="copy-btn" data-copy="47530100000002">कॉपी / Copy</button>
+                  </dd>
+                </div>
+                <div class="bank-row">
+                  <dt>IFSC कोड / Code</dt>
+                  <dd>
+                    <strong class="tabular mono-val">BARB0BRGBXX</strong>
+                    <button type="button" class="copy-btn" data-copy="BARB0BRGBXX">कॉपी / Copy</button>
+                  </dd>
+                </div>
+              </dl>
+              <p class="bank-tip">
+                <span class="bi-hi">* ध्यान दें: IFSC कोड में 5वाँ अक्षर अंक शून्य (<strong>0</strong>) है।</span>
+                <span class="bi-en">* Note: The 5th character of IFSC code is digit zero (<strong>0</strong>), not letter O.</span>
+              </p>
+            </div>
+
+            <!-- Bank 2: ICICI Bank -->
+            <div class="bank-box">
+              <div class="bank-box__title">
+                <span class="bank-num">2</span>
+                <div>
+                  <strong class="bi-hi">ICICI बैंक — शाखा बड़ीसादड़ी</strong>
+                  <span class="bi-en">ICICI Bank — Barisadri Branch</span>
+                </div>
+              </div>
+              <dl class="bank-rows">
+                <div class="bank-row">
+                  <dt><span class="bi-hi">खाता नाम</span><span class="bi-en">Account Name</span></dt>
+                  <dd>
+                    <span>हुरा बा गौ सेवा संस्थान</span>
+                    <button type="button" class="copy-btn" data-copy="हुरा बा गौ सेवा संस्थान">कॉपी / Copy</button>
+                  </dd>
+                </div>
+                <div class="bank-row">
+                  <dt><span class="bi-hi">खाता संख्या</span><span class="bi-en">Account No.</span></dt>
+                  <dd>
+                    <strong class="tabular mono-val">665901702321</strong>
+                    <button type="button" class="copy-btn" data-copy="665901702321">कॉपी / Copy</button>
+                  </dd>
+                </div>
+                <div class="bank-row">
+                  <dt>IFSC कोड / Code</dt>
+                  <dd>
+                    <strong class="tabular mono-val">ICIC0006659</strong>
+                    <button type="button" class="copy-btn" data-copy="ICIC0006659">कॉपी / Copy</button>
+                  </dd>
+                </div>
+              </dl>
+            </div>
+
+            <!-- 80G Verification Box -->
+            <div class="tax-info-box">
+              <div class="tax-info-box__head">
+                <strong>80G प्रमाण पत्र / Tax Exemption Details</strong>
+                <button type="button" class="copy-btn copy-btn--light" data-copy="AABTH9221MF2024101">80G कॉपी / Copy</button>
+              </div>
+              <p class="tax-info-box__code tabular">AABTH9221MF2024101</p>
+              <p class="bi-hi">80G आयकर छूट रसीद प्राप्त करने के लिए कृपया व्हाट्सएप पर भुगतान स्क्रीनशॉट के साथ अपना <strong>पूरा नाम, पता, मोबाइल नंबर व पैन नंबर (PAN)</strong> अवश्य भेजें।</p>
+              <p class="bi-en">For an 80G tax deduction receipt, please share your <strong>Full Name, Address, Mobile Number, and PAN Card No.</strong> along with the payment screenshot on WhatsApp.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive WhatsApp Confirmation Form + Live Aabhar-Patra Preview -->
+        <div class="receipt-builder reveal" id="receipt-preview">
+          <div class="receipt-builder__form">
+            <span class="section-eyebrow" style="margin-bottom: 6px;">त्वरित रसीद अनुरोध • Instant Receipt Request</span>
+            <h3 class="bi-hi">भुगतान के बाद व्हाट्सएप पर विवरण भेजें</h3>
+            <h3 class="bi-en">Send Your Donation Details on WhatsApp</h3>
+            <p class="form-hint">
+              <span class="bi-hi">नीचे विवरण भरते ही दाईं ओर आपका नमूना आभार-पत्र स्वतः तैयार हो जाएगा और एक क्लिक में व्हाट्सएप संदेश बन जाएगा।</span>
+              <span class="bi-en">Fill in your details below to preview a sample thank-you letter and send your verified receipt request in one click.</span>
+            </p>
+
+            <form id="donorForm" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="donorName">भामाशाह / दानकर्ता का नाम <span class="lbl-en">(Full Name)</span></label>
+                  <input type="text" id="donorName" placeholder="जैसे: श्री रमेशचंद्र शर्मा" maxlength="60" />
+                </div>
+                <div class="field">
+                  <label for="donorCity">निवासी / गाँव व शहर <span class="lbl-en">(City / Village)</span></label>
+                  <input type="text" id="donorCity" placeholder="जैसे: करजू, प्रतापगढ़ (राज.)" maxlength="60" />
+                </div>
+                <div class="field">
+                  <label for="donorMobile">मोबाइल नंबर <span class="lbl-en">(Mobile No.)</span></label>
+                  <input type="tel" id="donorMobile" inputmode="numeric" placeholder="10 अंकों का मोबाइल नंबर" maxlength="14" />
+                </div>
+                <div class="field">
+                  <label for="donorAmount">दान राशि (₹) <span class="lbl-en">(Amount in INR)</span></label>
+                  <input type="number" id="donorAmount" min="1" step="1" value="1100" />
+                </div>
+                <div class="field">
+                  <label for="paymentMode">भुगतान माध्यम <span class="lbl-en">(Payment Mode)</span></label>
+                  <select id="paymentMode">
+                    <option value="UPI / QR स्कैन">UPI / QR स्कैन (Scan &amp; Pay)</option>
+                    <option value="BRGB बैंक (करजू)">BRGB बैंक ट्रांसफर (47530100000002)</option>
+                    <option value="ICICI बैंक (बड़ीसादड़ी)">ICICI बैंक ट्रांसफर (665901702321)</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="sevaPurpose">सेवा उद्देश्य <span class="lbl-en">(Seva Purpose)</span></label>
+                  <select id="sevaPurpose">
+                    <option value="जन्मदिन / शुभ अवसर लापसी भोग">जन्मदिन / शुभ अवसर लापसी भोग</option>
+                    <option value="सामान्य गौ सेवा व हरा चारा">सामान्य गौ सेवा व हरा चारा</option>
+                    <option value="गौवंश आश्रय व मासिक चारा सहयोग">गौवंश आश्रय व मासिक चारा सहयोग</option>
+                    <option value="वार्षिक पर्व एवं गौ पूजन सहयोग">वार्षिक पर्व एवं गौ पूजन सहयोग</option>
+                    <option value="80G आयकर छूट दान">80G आयकर छूट दान</option>
+                  </select>
+                </div>
+                <div class="field field--full">
+                  <label for="donorPan">पैन नंबर (वैकल्पिक — केवल 80G रसीद हेतु) <span class="lbl-en">(PAN No. — Optional, for 80G)</span></label>
+                  <input type="text" id="donorPan" placeholder="ABCDE1234F (नोट: केवल व्हाट्सएप संदेश में जाएगा, साइट पर सेव नहीं होता)" maxlength="10" style="text-transform: uppercase;" />
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn--whatsapp btn--lg">
+                  <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 01-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 012.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
+                  <span class="bi-hi">व्हाट्सएप पर विवरण व स्क्रीनशॉट भेजें</span>
+                  <span class="bi-en">Send Details on WhatsApp</span>
+                </button>
+                <button type="button" class="btn btn--outline-maroon" id="printCertificateBtn">
+                  <span class="bi-hi">नमूना आभार-पत्र प्रिंट करें</span>
+                  <span class="bi-en">Print Sample</span>
+                </button>
+              </div>
+              <p class="privacy-note">
+                <span class="bi-hi">आपका विवरण किसी सर्वर पर सुरक्षित (सेव) नहीं होता; यह सीधे आपके व्हाट्सएप ऐप में खुलता है।</span>
+                <span class="bi-en">Privacy note: No data is stored on any server. Submitting simply opens WhatsApp with your pre-filled message.</span>
+              </p>
+            </form>
+          </div>
+
+          <!-- Live Styled Aabhar-Patra (echoing Image 1 faithfully!) -->
+          <div class="aabhar-wrap">
+            <div class="aabhar-card" id="aabharCard" aria-label="आभार-पत्र नमूना पूर्वावलोकन">
+              <div class="aabhar-sample-pill">नमूना पूर्वावलोकन • SAMPLE PREVIEW</div>
+
+              <div class="aabhar-top-meta">
+                <span>रजि. नं. 25/प्रतापगढ़/2015-16</span>
+                <span class="aabhar-motto">॥ गौ सेवा राष्ट्र सेवा ॥</span>
+                <span class="tabular">80G: AABTH9221MF2024101</span>
+              </div>
+
+              <div class="aabhar-header">
+                <img src="assets/kalash.png" alt="" class="aabhar-kalash" width="46" height="62" />
+                <div>
+                  <h4 class="aabhar-title">हुरा बा गौ सेवा संस्थान</h4>
+                  <p class="aabhar-addr">करजू, वाया- बड़ीसादड़ी, तह. छोटीसादड़ी, जिला-प्रतापगढ़ (राज.) 312403</p>
+                  <span class="aabhar-ribbon">आभार-पत्र</span>
+                  <p class="aabhar-est">स्थापना वर्ष 2015</p>
+                </div>
+                <img src="assets/logo.png" alt="" class="aabhar-logo" width="58" height="58" />
+              </div>
+
+              <p class="aabhar-date">दिनांक: <span id="previewDate">—</span></p>
+
+              <p class="aabhar-body">
+                आदरणीय भामाशाह श्रीमान् / श्रीमती <strong class="aabhar-fill" id="previewName">आपका शुभ नाम</strong>,
+                निवासी <strong class="aabhar-fill" id="previewCity">ग्राम / शहर</strong>।
+                आप श्री द्वारा गौशाला में <strong class="aabhar-fill" id="previewPurpose">जन्मदिन / शुभ अवसर लापसी भोग</strong>
+                हेतु दिया गया आर्थिक सहयोग राशि
+                <strong class="aabhar-fill tabular" id="previewAmount">₹1,100/-</strong>
+                (<span id="previewMode">UPI / QR स्कैन</span>) के लिए गौशाला परिवार आप एवं आपके परिवार का हार्दिक आभार व्यक्त करता है।
+              </p>
+
+              <p class="aabhar-blessing">
+                आपके द्वारा दिए गए सहयोग से 400 या इससे अधिक गौवंश की सेवा हो सकेगी।
+                गौ माता की कृपा आप एवं आपके परिवार पर सदैव बनी रहे।
+              </p>
+
+              <div class="aabhar-band">
+                गौ शाला परिवार आपके दीर्घायु व स्वस्थ जीवन की कामना करता है।
+              </div>
+
+              <div class="aabhar-foot">
+                <span>सम्पर्क व व्हाट्सएप: <strong class="tabular">8905912191</strong></span>
+                <span>प्रबन्धक/अध्यक्ष • करजू 312403</span>
+              </div>
+              <p class="aabhar-disclaimer">
+                * यह केवल वेबसाइट पर नमूना पूर्वावलोकन है। आधिकारिक 80G रसीद भुगतान पुष्टि के उपरांत संस्थान द्वारा जारी की जाएगी।
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Annual Festivals & Cultural Gatherings -->
+    <section class="section section--ivory" id="festivals">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow" data-i18n="festEyebrow">सांस्कृतिक एवं धार्मिक आयोजन</p>
+          <h2 class="section-title" data-i18n="festTitle">गौशाला में मनाये जाने वाले पावन वार्षिक पर्व</h2>
+          <p class="section-desc" data-i18n="festDesc">
+            गौ शाला में प्रतिवर्ष ये मंगलमय पर्व धूमधाम व श्रद्धा के साथ मनाये जाते हैं।
+            आप भी सपरिवार पधारने का कष्ट करें।
+          </p>
+        </div>
+
+        <div class="fest-grid">
+          <article class="fest-card reveal">
+            <span class="fest-card__kicker">भाद्रपद माह</span>
+            <h3 data-i18n="fest1Title">श्रीकृष्ण जन्माष्टमी</h3>
+            <p data-i18n="fest1Desc">गौ पूजन, विशेष भजन-कीर्तन एवं गौवंश के लिए पौष्टिक आहार व लापसी का महाभोग।</p>
+          </article>
+          <article class="fest-card reveal">
+            <span class="fest-card__kicker">कार्तिक माह</span>
+            <h3 data-i18n="fest2Title">गोवर्धन पूजा</h3>
+            <p data-i18n="fest2Desc">अन्नकूट महोत्सव, पारंपरिक श्रृंगार एवं ग्रामवासियों के संग सामूहिक गौ सेवा आरती।</p>
+          </article>
+          <article class="fest-card reveal">
+            <span class="fest-card__kicker">विशेष अनुष्ठान</span>
+            <h3 data-i18n="fest3Title">गायत्री यज्ञ</h3>
+            <p data-i18n="fest3Desc">विश्व कल्याण, गौवंश आरोग्य एवं क्षेत्र की सुख-समृद्धि हेतु वैदिक मंत्रोच्चारण से हवन।</p>
+          </article>
+          <article class="fest-card reveal">
+            <span class="fest-card__kicker">पौष / माघ माह</span>
+            <h3 data-i18n="fest4Title">मकर संक्रांति</h3>
+            <p data-i18n="fest4Desc">पुण्य दान पर्व के अवसर पर गुड़, तिल, लापसी एवं हरे चारे की विशेष तुलादान सेवा।</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership / Committee Members (Directly from official letterhead) -->
+    <section class="section section--sand" id="committee">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow" data-i18n="commEyebrow">संस्थान कार्यकारिणी</p>
+          <h2 class="section-title" data-i18n="commTitle">सेवा में समर्पित प्रमुख पदाधिकारी</h2>
+          <p class="section-desc" data-i18n="commDesc">
+            संस्थान के संचालन, गौशाला दर्शन, चारा दान अथवा किसी भी जानकारी के लिए सीधे सम्पर्क करें।
+          </p>
+        </div>
+
+        <div class="committee-grid">
+          <article class="member-card reveal">
+            <span class="member-role" data-i18n="rolePresident">अध्यक्ष</span>
+            <h3>श्री दयाल शर्मा</h3>
+            <a href="tel:+917340047809" class="member-phone tabular">मो. 7340047809</a>
+          </article>
+          <article class="member-card reveal">
+            <span class="member-role" data-i18n="roleSecretary">मंत्री</span>
+            <h3>श्री सत्यनारायण</h3>
+            <a href="tel:+919929973205" class="member-phone tabular">मो. 9929973205</a>
+          </article>
+          <article class="member-card reveal">
+            <span class="member-role" data-i18n="roleTreasurer">कोषाध्यक्ष</span>
+            <h3>श्री नारायण जणवा</h3>
+            <a href="tel:+919636635492" class="member-phone tabular">मो. 9636635492</a>
+          </article>
+          <article class="member-card reveal">
+            <span class="member-role" data-i18n="roleManager">प्रबन्धक</span>
+            <h3>श्री लक्ष्मीनारायण</h3>
+            <a href="tel:+919950547788" class="member-phone tabular">मो. 9950547788</a>
+          </article>
+        </div>
+
+        <div class="helpline-strip reveal">
+          <div>
+            <strong data-i18n="helpTitle">गौ सेवक सहायता एवं व्हाट्सएप हेल्पलाइन</strong>
+            <span data-i18n="helpSub">दान रसीद, स्क्रीनशॉट सत्यापन एवं त्वरित जानकारी हेतु</span>
+          </div>
+          <div class="helpline-strip__actions">
+            <a href="https://wa.me/918905912191" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">व्हाट्सएप: 8905912191</a>
+            <a href="tel:+919829768071" class="btn btn--outline-maroon">अन्य सम्पर्क: 9829768071</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bilingual FAQ Accordion -->
+    <section class="section section--ivory" id="faq">
+      <div class="container container--narrow">
+        <div class="section-head">
+          <p class="section-eyebrow" data-i18n="faqEyebrow">सहायता केंद्र • Help</p>
+          <h2 class="section-title" data-i18n="faqTitle">अक्सर पूछे जाने वाले प्रश्न (FAQ)</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <span>क्या दान पर 80G आयकर छूट मिलती है? / Is my donation eligible for 80G tax exemption?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-body">
+              <p>जी हाँ। हुरा बा गौ सेवा संस्थान आयकर अधिनियम की धारा <strong>80G</strong> के तहत पंजीकृत है (क्रमांक: <strong class="tabular">AABTH9221MF2024101</strong>)। 80G रसीद के लिए कृपया भुगतान स्क्रीनशॉट के साथ अपना पूरा नाम, पता, मोबाइल नंबर और पैन नंबर (PAN) व्हाट्सएप <strong>8905912191</strong> पर भेजें।</p>
+              <p class="faq-en">Yes, Hura Ba Gau Seva Sansthan is registered under Section 80G (No.: <strong>AABTH9221MF2024101</strong>). Please share your Name, Address, Mobile No., and PAN along with the payment screenshot on WhatsApp <strong>8905912191</strong> to receive your official 80G receipt.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>भुगतान के बाद रसीद कैसे प्राप्त करें? / How do I receive my donation receipt?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-body">
+              <p>QR स्कैन या बैंक ट्रांसफर करने के तुरंत बाद उसका स्क्रीनशॉट <strong>8905912191</strong> पर व्हाट्सएप कर दें। आप ऊपर दिए गए फॉर्म का उपयोग करके भी सीधे व्हाट्सएप संदेश भेज सकते हैं।</p>
+              <p class="faq-en">Simply send your payment screenshot to <strong>8905912191</strong> on WhatsApp, or use the pre-filled receipt request form above.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>जन्मदिन या शुभ कार्य पर लापसी/चारा भोग कैसे करवाएं? / How can I sponsor birthday or auspicious bhog?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-body">
+              <p>आप किसी भी शुभ तिथि पर गौमाता को लापसी, गुड़ और हरी घास का भोग लगवाने के लिए व्हाट्सएप <strong>8905912191</strong> या प्रबन्धक <strong>9950547788</strong> पर 1 दिन पूर्व सूचना दे सकते हैं।</p>
+              <p class="faq-en">Inform our team one day in advance via WhatsApp <strong>8905912191</strong> or call <strong>9950547788</strong> to sponsor fresh green grass, jaggery, and traditional lapsi bhog.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>क्या हम परिवार सहित गौशाला दर्शन हेतु आ सकते हैं? / Can we visit the gaushala in person?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-body">
+              <p>अवश्य! आपका एवं आपके परिवार का हार्दिक स्वागत है। गौशाला <strong>करजू, वाया- बड़ीसादड़ी, तह. छोटीसादड़ी, जिला-प्रतापगढ़ (राज.) 312403</strong> में स्थित है। आने से पूर्व कृपया <strong>7340047809</strong> या <strong>8905912191</strong> पर सम्पर्क कर लें।</p>
+              <p class="faq-en">Yes, devotees and families are warmly welcome at our Karju, Pratapgarh campus. Please call <strong>7340047809</strong> or <strong>8905912191</strong> before visiting.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section class="section section--sand" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="section-eyebrow" data-i18n="contactEyebrow">हमसे सम्पर्क करें</p>
+            <h2 class="section-title" data-i18n="contactTitle">गौशाला का पता एवं सीधा संवाद</h2>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">📍</span>
+                <div>
+                  <strong data-i18n="addrLabel">पूर्ण पता</strong>
+                  <p>हुरा बा गौ सेवा संस्थान<br />करजू, वाया- बड़ीसादड़ी, तह. छोटीसादड़ी,<br />जिला-प्रतापगढ़ (राजस्थान) — 312403</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">📞</span>
+                <div>
+                  <strong data-i18n="phoneLabel">सम्पर्क सूत्र (अध्यक्ष / प्रबन्धक / हेल्पलाइन)</strong>
+                  <p class="tabular">
+                    <a href="tel:+917340047809">7340047809</a> &nbsp;•&nbsp;
+                    <a href="tel:+919950547788">9950547788</a> &nbsp;•&nbsp;
+                    <a href="tel:+919829768071">9829768071</a><br />
+                    व्हाट्सएप: <a href="https://wa.me/918905912191" target="_blank" rel="noopener noreferrer"><strong>8905912191</strong></a>
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">✉️</span>
+                <div>
+                  <strong data-i18n="emailLabel">आधिकारिक ईमेल</strong>
+                  <p>
+                    <a href="mailto:hurabagoshala@gmail.com">Hurabagoshala@gmail.com</a>
+                    <button type="button" class="copy-chip" data-copy="Hurabagoshala@gmail.com">कॉपी</button>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-cta-row">
+              <a href="https://wa.me/918905912191" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">
+                <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 01-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 012.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
+                <span data-i18n="ctaWhatsapp">व्हाट्सएप पर जुड़ें</span>
+              </a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Karju+Barisadri+Chhoti+Sadri+Pratapgarh+Rajasthan+312403" target="_blank" rel="noopener noreferrer" class="btn btn--outline-navy">
+                <span data-i18n="mapBtn">गूगल मैप पर दिशा देखें ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="location-card reveal">
+            <div class="location-card__badge">ग्राम करजू • पिन 312403</div>
+            <iframe
+              class="location-card__map"
+              title="हुरा बा गौ सेवा संस्थान, करजू, प्रतापगढ़ मानचित्र"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Karju,Chhoti%20Sadri,Pratapgarh,Rajasthan%20312403&amp;t=&amp;z=12&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+            ></iframe>
+            <div class="location-card__footer">
+              <div>
+                <p class="location-card__title">हुरा बा गौ सेवा संस्थान</p>
+                <p class="location-card__sub">करजू, वाया- बड़ीसादड़ी, तह. छोटीसादड़ी, जिला-प्रतापगढ़ (राज.)</p>
+              </div>
+              <a href="https://www.google.com/maps/search/?api=1&query=Karju+Barisadri+Chhoti+Sadri+Pratapgarh+Rajasthan+312403" target="_blank" rel="noopener noreferrer" class="btn btn--saffron btn--sm">दिशा देखें ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dignified Heritage Footer -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="footer__lockup">
+          <img src="assets/logo.png" alt="हुरा बा गौ सेवा संस्थान प्रतीक चिह्न" width="60" height="60" />
+          <div>
+            <h3>हुरा बा गौ सेवा संस्थान</h3>
+            <p>॥ गौ सेवा राष्ट्र सेवा ॥ • स्था. 2015</p>
+          </div>
+        </div>
+        <p class="footer__blessing">
+          गौ शाला परिवार आपके दीर्घायु व स्वस्थ जीवन की कामना करता है।
+          आप तन, मन और धन से गौ सेवा में लगे रहें — जय गौ माता!
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4>त्वरित लिंक</h4>
+        <ul>
+          <li><a href="#about">हमारा परिचय</a></li>
+          <li><a href="#seva">गौ सेवा कार्य</a></li>
+          <li><a href="#donate">दान व 80G विवरण</a></li>
+          <li><a href="#festivals">वार्षिक पर्व</a></li>
+          <li><a href="#committee">कार्यकारिणी सदस्य</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>आधिकारिक विवरण</h4>
+        <ul class="footer__meta">
+          <li>रजि. नं.: <strong>25/प्रतापगढ़/2015-16</strong></li>
+          <li>80G क्र.: <strong class="tabular">AABTH9221MF2024101</strong></li>
+          <li>व्हाट्सएप: <a href="https://wa.me/918905912191" target="_blank" rel="noopener noreferrer" class="tabular">8905912191</a></li>
+          <li>ईमेल: <a href="mailto:hurabagoshala@gmail.com">Hurabagoshala@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <span>© <span id="currentYear">2026</span> हुरा बा गौ सेवा संस्थान, करजू (प्रतापगढ़)। सर्वाधिकार सुरक्षित।</span>
+        <span class="proposal-note">प्रस्तावना हेतु निर्मित नमूना (डमी) वेबसाइट • Proposal Preview</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Action Button (Desktop & Mobile) -->
+  <a
+    href="https://wa.me/918905912191?text=%E0%A4%9C%E0%A4%AF%20%E0%A4%97%E0%A5%8C%20%E0%A4%AE%E0%A4%BE%E0%A4%A4%E0%A4%BE%21%20%E0%A4%AE%E0%A5%88%E0%A4%82%20%E0%A4%B9%E0%A5%81%E0%A4%B0%E0%A4%BE%20%E0%A4%AC%E0%A4%BE%20%E0%A4%97%E0%A5%8C%20%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%20%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BE%E0%A4%A8%20%E0%A4%B8%E0%A5%87%20%E0%A4%9C%E0%A5%81%E0%A4%A1%E0%A4%BC%E0%A4%A8%E0%A4%BE%20%2F%20%E0%A4%A6%E0%A4%BE%E0%A4%A8%20%E0%A4%B0%E0%A4%B8%E0%A5%80%E0%A4%A6%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AA%E0%A5%8D%E0%A4%A4%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A4%BE%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%A4%E0%A4%BE%2F%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%A4%E0%A5%80%20%E0%A4%B9%E0%A5%82%E0%A4%81%E0%A5%A4"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-fab"
+    aria-label="व्हाट्सएप पर सम्पर्क करें या दान रसीद प्राप्त करें"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 01-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 012.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
+    <span class="wa-fab__label">व्हाट्सएप / रसीद</span>
+  </a>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div class="mobile-sticky-bar" aria-label="त्वरित कार्रवाई">
+    <a href="#donate" class="btn btn--saffron">दान करें / Donate</a>
+    <a href="https://wa.me/918905912191" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">व्हाट्सएप</a>
+  </div>
+
+  <!-- QR Zoom Modal -->
+  <div class="modal" id="qrModal" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__card modal__card--qr">
+      <button type="button" class="modal__close" data-close-modal aria-label="बंद करें">×</button>
+      <h3 id="qrModalTitle">हुरा बा गौ सेवा संस्थान — UPI QR</h3>
+      <p class="modal__sub">PhonePe • Google Pay • Paytm • BHIM से स्कैन करें</p>
+      <img src="assets/donation-qr.png" alt="हुरा बा गौ सेवा संस्थान बड़ा UPI QR कोड" class="modal__qr-img" />
+      <p class="modal__note">भुगतान के बाद <strong>8905912191</strong> व्हाट्सएप पर स्क्रीनशॉट भेजकर 80G रसीद प्राप्त करें।</p>
+      <div class="modal__actions">
+        <a href="assets/donation-qr.png" download="Hura-Ba-Gaushala-Donation-QR.png" class="btn btn--navy btn--sm">QR डाउनलोड करें</a>
+        <a href="https://wa.me/918905912191" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm">स्क्रीनशॉट भेजें</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
