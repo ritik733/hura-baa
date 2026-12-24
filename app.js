@@ -63,7 +63,6 @@
       seva3Title: 'गौ पूजन, यज्ञ व वार्षिक उत्सव',
       seva3Desc: 'प्रतिवर्ष श्रीकृष्ण जन्माष्टमी, गोवर्धन पूजा, गायत्री यज्ञ और मकर संक्रांति के पावन अवसर पर सनातन परंपरा से पूजन एवं भंडारे।',
       seva3Cta: '₹2,100 से पर्व में जुड़ें →',
-      galleryNote: '* प्रस्तावना नोट: स्वीकृति के उपरांत इस खंड में संस्थान की वास्तविक गौशाला सेवा गैलरी व दैनिक फोटो जोड़े जा सकते हैं।',
       festEyebrow: 'सांस्कृतिक एवं धार्मिक आयोजन',
       festTitle: 'गौशाला में मनाये जाने वाले पावन वार्षिक पर्व',
       festDesc: 'गौ शाला में प्रतिवर्ष ये मंगलमय पर्व धूमधाम व श्रद्धा के साथ मनाये जाते हैं। आप भी सपरिवार पधारने का कष्ट करें।',
@@ -101,10 +100,7 @@
       galleryModalEyebrow: 'हुरा बा गौ सेवा संस्थान • फोटो संग्रह',
       galleryModalTitle: 'सम्पूर्ण गौ सेवा फोटो गैलरी',
       galleryBackHome: '← मुख्य पृष्ठ पर वापस जाएं',
-      galleryPageDesc: 'यहाँ संस्थान की 10 प्रमुख सेवा झलकियाँ एवं प्रत्येक फोटो के नीचे उसका विवरण दिया गया है।',
-      galleryLoadMore: 'और 10 फोटो लोड करें',
-      galleryLockedBadge: 'लॉक',
-      galleryLoadMoreNote: 'अगले 10 फोटो जल्द ही जोड़े जाएंगे — यह विकल्प फ़िलहाल लॉक है।'
+      galleryPageDesc: 'यहाँ संस्थान की 10 प्रमुख सेवा झलकियाँ एवं प्रत्येक फोटो के नीचे उसका विवरण दिया गया है।'
     },
     en: {
       skip: 'Skip to main content',
@@ -155,7 +151,6 @@
       seva3Title: 'Gau Puja, Yajna & Festivals',
       seva3Desc: 'Traditional celebrations of Janmashtami, Govardhan Puja, Gayatri Yajna, and Makar Sankranti every year.',
       seva3Cta: 'Support Festivals ₹2,100 →',
-      galleryNote: '* Proposal note: Real gaushala photography can be placed in this showcase once approved by the client.',
       festEyebrow: 'Cultural & Sacred Gatherings',
       festTitle: 'Annual Festivals Celebrated at the Gaushala',
       festDesc: 'You and your family are warmly invited to join us during these auspicious celebrations.',
@@ -193,10 +188,7 @@
       galleryModalEyebrow: 'Hura Ba Gau Seva Sansthan • Photo Collection',
       galleryModalTitle: 'Full Gau Seva Photo Gallery',
       galleryBackHome: '← Back to Home',
-      galleryPageDesc: 'Browse 10 featured Gaushala service photos with their comments below.',
-      galleryLoadMore: 'Load More',
-      galleryLockedBadge: 'Locked',
-      galleryLoadMoreNote: 'Next 10 photos will be added soon — Load More is currently locked.'
+      galleryPageDesc: 'Browse 10 featured Gaushala service photos with their comments below.'
     }
   };
 

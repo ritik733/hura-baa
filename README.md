@@ -1,16 +1,17 @@
-# Hura Ba Gau Seva Sansthan (`hura-ba-gaushala`)
+# Hura Ba Gau Seva Sansthan (`hura-baa`)
 
-Static HTML, CSS, and zero-dependency vanilla JavaScript web project extracted from `hura-ba-gaushala.zip`.
+Static HTML, CSS, and zero-dependency vanilla JavaScript website for Hura Ba Gau Seva Sansthan, Karju (Pratapgarh, Rajasthan).
 
 ## Project Files
 
-- `index.html` — Main bilingual webpage + native `<dialog>` full gallery view
-- `styles.css` — Page and gallery carousel/dialog styles
+- `index.html` — Main bilingual webpage (About, Gallery carousel, Seva, Donation & 80G, Aabhar-Patra preview, Festivals, Committee, FAQ, Contact & Map)
+- `gallery.html` — Dedicated full photo gallery page
+- `styles.css` — Responsive styles and single-page print layout for the Aabhar-Patra preview
 - `app.js` — Interactive logic (Hindi/English switcher, gallery carousel & full gallery view, donation chips, live Aabhar-Patra preview, copy helpers, WhatsApp message builder, QR modal)
 - `assets/` — Brand images (`logo.png`, `hero-gausevak.jpg`, `kalash.png`, `donation-qr.png`)
-- `assets/gallery/` — Drop your numbered gallery photos here (`0001` through `0010`, e.g. `0001.jpg`, `0002.jpg`, ..., `0010.jpg`)
-- `assets/placeholders/` — Theme-matched SVG fallback artwork (`0001.svg`–`0010.svg`) used when `assets/gallery/` has fewer than 5 photos
-- `package.json` & `server.js` — Zero-dependency Node.js static file server + dynamic `/gallery-manifest.json` endpoint
+- `assets/gallery/` — Numbered gallery photos (`0001` through `0010`, e.g. `0001.jpg`–`0010.jpg`)
+- `assets/placeholders/` — Theme-matched SVG fallback artwork (`0001.svg`–`0010.svg`) used if `assets/gallery/` has fewer than 5 photos
+- `package.json`, `server.js` & `scripts/gallery-manifest.js` — Zero-dependency Node.js static file server and manifest generator (`gallery-manifest.json`)
 
 ## Adding Gallery Photos (`0001`–`0010`)
 
@@ -28,11 +29,16 @@ Refresh the page while running `npm start` / `node server.js`:
 - If fewer than 5 photos are in `assets/gallery/`, your uploaded photos replace their matching numbered slots and the remaining slots up to `0010` use the built-in theme placeholders.
 - To customize titles/comments per photo, edit `DEFAULT_GALLERY_ITEMS` in `app.js` or add an optional `assets/gallery/captions.json`.
 
-## How to Run / Rerun
+## How to Run
 
 ```powershell
-cd C:\Users\ritik\.gemini\antigravity\scratch\hura-ba-gaushala
 npm start
+```
+
+Generate static `gallery-manifest.json` (used for static deployments such as Vercel):
+
+```powershell
+npm run build
 ```
 
 Or run directly with Node.js:

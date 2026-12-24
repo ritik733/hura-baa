@@ -1103,13 +1103,6 @@ button {
 }
 .text-link:hover { color: var(--maroon); }
 
-.gallery-note {
-  margin: 1.45rem 0 0;
-  text-align: center;
-  font-size: 0.82rem;
-  color: var(--ink-soft);
-}
-
 /* ==========================================================================
    FLAGSHIP BILINGUAL DONATION HUB (Royal Navy + Warm Ivory)
    ========================================================================== */
@@ -2121,12 +2114,8 @@ button {
   align-items: center;
   gap: 0.75rem;
   flex-wrap: wrap;
-  /* Keeps Proposal Preview label clear of the bottom-right floating WhatsApp button */
+  /* Keeps footer text clear of the bottom-right floating WhatsApp button */
   padding-right: 11.5rem;
-}
-.proposal-note {
-  color: var(--gold-light);
-  font-weight: 600;
 }
 
 /* ==========================================================================
@@ -2229,7 +2218,7 @@ button {
 .modal__note { margin: 0 0 1rem; font-size: 0.86rem; color: var(--ink-muted); }
 .modal__actions { display: flex; justify-content: center; gap: 0.6rem; flex-wrap: wrap; }
 
-/* Separate Gallery Page & Locked Load More */
+/* Separate Gallery Page */
 .section--gallery-page {
   background: linear-gradient(180deg, #fffdf9 0%, var(--bg-ivory) 100%);
   padding-top: clamp(2rem, 4vw, 3.25rem);
@@ -2323,43 +2312,6 @@ button {
   font-size: 0.9rem;
   color: var(--ink-muted);
   line-height: 1.55;
-}
-
-.gallery-load-more {
-  margin-top: 2.5rem;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.65rem;
-}
-
-.btn--locked {
-  background: #e9dfd0;
-  color: #6c5b4f;
-  border-color: #cfc0aa;
-  cursor: not-allowed;
-  opacity: 0.92;
-  box-shadow: none;
-}
-.btn--locked:hover {
-  transform: none;
-}
-
-.lock-pill {
-  display: inline-block;
-  font-size: 0.72rem;
-  font-weight: 800;
-  padding: 0.14rem 0.52rem;
-  border-radius: var(--radius-pill);
-  background: rgba(143, 29, 33, 0.12);
-  color: var(--maroon);
-}
-
-.gallery-load-note {
-  margin: 0;
-  font-size: 0.86rem;
-  color: var(--ink-soft);
 }
 
 .toast {
