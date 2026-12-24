@@ -2609,20 +2609,84 @@ button {
 }
 
 /* ==========================================================================
-   Clean Print Mode — Prints ONLY the Aabhar-Patra Sample Preview
+   Clean Print Mode — Prints ONLY the Aabhar-Patra on a Single Page
    ========================================================================== */
+@page {
+  size: A4 portrait;
+  margin: 14mm;
+}
+
 @media print {
-  body * { visibility: hidden; }
-  #aabharCard, #aabharCard * { visibility: visible; }
+  body:has(#aabharCard),
+  html:has(#aabharCard) {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+  }
+
+  body:has(#aabharCard) > :not(#main-content),
+  body:has(#aabharCard) #main-content > :not(#donate),
+  body:has(#aabharCard) #donate > .container > :not(#receipt-preview),
+  body:has(#aabharCard) #receipt-preview > :not(.aabhar-wrap) {
+    display: none !important;
+  }
+
+  body:has(#aabharCard) #main-content,
+  body:has(#aabharCard) #donate,
+  body:has(#aabharCard) #donate > .container,
+  body:has(#aabharCard) #receipt-preview,
+  body:has(#aabharCard) .aabhar-wrap {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: none !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
   #aabharCard {
-    position: fixed;
-    left: 50%;
-    top: 24mm;
-    transform: translateX(-50%);
-    width: 175mm;
-    box-shadow: none;
-    border-width: 4px;
+    position: static !important;
+    transform: none !important;
+    width: 100% !important;
+    max-width: 175mm !important;
+    margin: 10mm auto 0 !important;
+    padding: 1.5rem 1.75rem 1.25rem !important;
+    box-shadow: none !important;
+    border-width: 4px !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
+  }
+
+  #aabharCard .aabhar-top-meta {
+    justify-content: space-between !important;
+    font-size: 0.76rem !important;
+  }
+  #aabharCard .aabhar-header {
+    grid-template-columns: 52px minmax(0, 1fr) 64px !important;
+    gap: 0.75rem !important;
+  }
+  #aabharCard .aabhar-kalash { width: 52px !important; }
+  #aabharCard .aabhar-logo { width: 64px !important; height: 64px !important; }
+  #aabharCard .aabhar-body {
+    text-align: justify !important;
+    font-size: 0.96rem !important;
+    line-height: 1.8 !important;
+  }
+  #aabharCard .aabhar-band {
+    border-radius: var(--radius-pill) !important;
+    font-size: 0.86rem !important;
+  }
+  #aabharCard .aabhar-foot {
+    justify-content: space-between !important;
+    font-size: 0.82rem !important;
   }
 }
