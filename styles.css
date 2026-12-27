@@ -872,8 +872,18 @@ button {
   object-fit: cover;
   transition: transform 0.35s ease;
 }
+.gallery-card__media.is-contain {
+  background: #f5ede0;
+}
+.gallery-card__media.is-contain img {
+  object-fit: contain;
+  padding: 0.35rem;
+}
 .gallery-card:hover .gallery-card__media img {
   transform: scale(1.03);
+}
+.gallery-card:hover .gallery-card__media.is-contain img {
+  transform: none;
 }
 
 .gallery-card__num {
@@ -2266,6 +2276,9 @@ button {
   box-shadow: var(--shadow-md);
   border-color: var(--gold);
 }
+.gallery-grid-card__media-link {
+  display: block;
+}
 .gallery-grid-card__media {
   position: relative;
   width: 100%;
@@ -2279,8 +2292,31 @@ button {
   object-fit: cover;
   transition: transform 0.35s ease;
 }
+.gallery-grid-card__media.is-contain {
+  background: #f5ede0;
+}
+.gallery-grid-card__media.is-contain img {
+  object-fit: contain;
+  padding: 0.45rem;
+}
 .gallery-grid-card:hover .gallery-grid-card__media img {
   transform: scale(1.03);
+}
+.gallery-grid-card:hover .gallery-grid-card__media.is-contain img {
+  transform: scale(1.015);
+}
+.gallery-grid-card__zoom {
+  position: absolute;
+  right: 0.55rem;
+  bottom: 0.55rem;
+  padding: 0.16rem 0.55rem;
+  border-radius: var(--radius-pill);
+  background: rgba(36, 24, 18, 0.72);
+  color: #fffaf2;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  pointer-events: none;
 }
 .gallery-grid-card__caption {
   padding: 1rem 1.1rem 1.15rem;
@@ -2548,7 +2584,11 @@ button {
     transform: translateY(-50%);
   }
   .carousel-btn { width: 40px; height: 40px; }
-  .carousel-markers { gap: 0.08rem; }
+  .carousel-markers {
+    gap: 0.08rem;
+    max-width: 280px;
+    margin-inline: auto;
+  }
   .carousel-marker {
     width: 24px;
     height: 24px;

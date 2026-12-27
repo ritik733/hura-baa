@@ -96,11 +96,11 @@
       galleryTitle: 'पावन गौ सेवा के सजीव दर्शन',
       galleryDesc: 'संस्थान में 400+ गौवंश की दैनिक देखभाल, हरा चारा, लापसी भोग और पावन उत्सवों की झलकियाँ।',
       galleryViewAll: 'सभी फोटो देखें',
-      galleryHint: 'सभी 10 फोटो एवं उनके विवरण देखने के लिए ऊपर दिए गए बटन पर क्लिक करें।',
+      galleryHint: 'सभी 22 फोटो, सम्मान, प्रमाण-पत्र एवं समाचार विवरण देखने के लिए ऊपर दिए गए बटन पर क्लिक करें।',
       galleryModalEyebrow: 'हुरा बा गौ सेवा संस्थान • फोटो संग्रह',
       galleryModalTitle: 'सम्पूर्ण गौ सेवा फोटो गैलरी',
       galleryBackHome: '← मुख्य पृष्ठ पर वापस जाएं',
-      galleryPageDesc: 'यहाँ संस्थान की 10 प्रमुख सेवा झलकियाँ एवं प्रत्येक फोटो के नीचे उसका विवरण दिया गया है।'
+      galleryPageDesc: 'यहाँ संस्थान की 22 प्रमुख सेवा झलकियाँ, सम्मान, प्रमाण-पत्र एवं समाचार संग्रह प्रत्येक फोटो के विवरण सहित दिया गया है।'
     },
     en: {
       skip: 'Skip to main content',
@@ -184,11 +184,11 @@
       galleryTitle: 'Glimpses of Daily Gau Seva',
       galleryDesc: 'Moments of daily care, green fodder service, shelter life, and sacred festivals for 400+ cows & calves.',
       galleryViewAll: 'View All',
-      galleryHint: 'Click “View All” above to open the gallery page with all 10 photos and comments.',
+      galleryHint: 'Click “View All” above to open the gallery page with all 22 photos, honors, certificates, and press clippings.',
       galleryModalEyebrow: 'Hura Ba Gau Seva Sansthan • Photo Collection',
       galleryModalTitle: 'Full Gau Seva Photo Gallery',
       galleryBackHome: '← Back to Home',
-      galleryPageDesc: 'Browse 10 featured Gaushala service photos with their comments below.'
+      galleryPageDesc: 'Browse 22 featured Gaushala photos, honors, official registration certificate, and press clippings with full descriptions.'
     }
   };
 
@@ -453,107 +453,271 @@
   });
 
   /* ==========================================================================
-     Gaushala Photo Gallery Carousel (0001..0010) & Full Gallery Dialog
+     Gaushala Photo Gallery Carousel (0001..0022) & Full Gallery Page
      ========================================================================== */
   const DEFAULT_GALLERY_ITEMS = [
     {
       slot: '0001',
-      placeholder: 'assets/placeholders/0001.svg',
+      src: 'assets/gallery/0001.jpg',
+      fit: 'cover',
+      pos: 'center 20%',
       tag: { hi: 'दैनिक सेवा', en: 'Daily Seva' },
-      title: { hi: 'प्रातःकालीन गौ सेवा व बछड़ों की देखभाल', en: 'Morning Gau Seva & Calf Care' },
+      title: { hi: 'हुरा बा एवं गौ सेवक बछड़े के साथ', en: 'Hura Ba & Gau Sevak Caring for a Calf' },
       comment: {
-        hi: 'प्रतिदिन सूर्योदय के साथ गौ सेवकों द्वारा बछड़ों व गौमाता की प्रेमपूर्वक देखभाल और स्वच्छता सेवा।',
-        en: 'Loving morning care, grooming, and shelter cleaning for cows and calves by dedicated Gau Sevaks.'
+        hi: 'गौशाला परिसर में संस्थापक हुरा बा एवं वरिष्ठ गौ सेवक नन्हे श्वेत बछड़े की स्नेहपूर्वक देखभाल करते हुए। पीछे सुरक्षित बाड़े में अन्य गौवंश भी दिखाई दे रहा है।',
+        en: 'Founder Hura Ba and a senior Gau Sevak affectionately caring for a young white calf inside the Gaushala shelter, with other sheltered cattle visible behind them.'
       }
     },
     {
       slot: '0002',
-      placeholder: 'assets/placeholders/0002.svg',
-      tag: { hi: 'हरा चारा', en: 'Green Fodder' },
-      title: { hi: 'ताज़ा हरा चारा एवं पौष्टिक आहार वितरण', en: 'Fresh Green Fodder Distribution' },
+      src: 'assets/gallery/0002.jpg',
+      fit: 'cover',
+      pos: 'center 20%',
+      tag: { hi: 'संस्थापक', en: 'Founder' },
+      title: { hi: 'गौ सेवक हुरा बा का पावन आशीर्वाद', en: 'Warm Blessings of Gau Sevak Hura Ba' },
       comment: {
-        hi: '400+ गौवंश के लिए प्रतिदिन ताजी हरी घास, कुट्टी एवं संतुलित सूखे चारे की नियमित व्यवस्था।',
-        en: 'Daily distribution of fresh green grass, chaff, and nutritious dry fodder for 400+ sheltered cattle.'
+        hi: 'भगवा दुपट्टा एवं रुद्राक्ष की माला धारण किए संस्थान के प्रेरणास्रोत हुरा बा, जिनका सम्पूर्ण जीवन निस्वार्थ गौ सेवा को समर्पित है।',
+        en: 'Wearing a saffron scarf and rudraksha mala, Hura Ba—whose selfless devotion inspired the Gaushala—extends warm blessings from the Karju campus.'
       }
     },
     {
       slot: '0003',
-      placeholder: 'assets/placeholders/0003.svg',
-      tag: { hi: 'भोग मुहिम', en: 'Bhog Campaign' },
-      title: { hi: 'जन्मदिन व शुभ अवसर पर लापसी-गुड़ भोग', en: 'Lapsi & Jaggery Birthday Bhog' },
+      src: 'assets/gallery/0003.jpg',
+      fit: 'cover',
+      pos: 'center 35%',
+      tag: { hi: 'सत्संग व सभा', en: 'Community Event' },
+      title: { hi: 'गौशाला आयोजन में विशाल जनसमूह की सहभागिता', en: 'Large Community Gathering at the Gaushala' },
       comment: {
-        hi: 'भामाशाहों द्वारा जन्मदिन, विवाह वर्षगांठ व पुण्य तिथियों पर गौमाता को लापसी व गुड़ का पावन भोग।',
-        en: 'Devotees celebrate birthdays and auspicious family occasions by offering traditional lapsi and jaggery.'
+        hi: 'गौ सेवा कथा एवं सभा के दौरान पंडाल में बड़ी संख्या में उपस्थित ग्रामवासी, वरिष्ठजन, माताएँ-बहनें एवं युवा; मंच के समीप पुष्पमाला पहने हुरा बा का अभिवादन करते भक्तजन।',
+        en: 'Devotees, village elders, women, and youth gathered under the pandal for a Gaushala event, greeting Hura Ba wearing a marigold garland in the foreground.'
       }
     },
     {
       slot: '0004',
-      placeholder: 'assets/placeholders/0004.svg',
-      tag: { hi: 'सुरक्षित आश्रय', en: 'Safe Shelter' },
-      title: { hi: 'विशाल छायादार गौशाला शेड परिसर', en: 'Spacious Shaded Gaushala Sheds' },
+      src: 'assets/gallery/0004.jpg',
+      fit: 'cover',
+      pos: 'center 52%',
+      tag: { hi: 'चारा भंडारण', en: 'Fodder Storage' },
+      title: { hi: 'गौवंश हेतु विशाल सूखा चारा भंडार शेड', en: 'Covered Dry Fodder Storage Shed' },
       comment: {
-        hi: 'धूप, वर्षा और शीत ऋतु से गौवंश की रक्षा हेतु हवादार एवं स्वच्छ छायादार आश्रय स्थल।',
-        en: 'Clean, well-ventilated shaded sheds protecting rescued and elderly cattle through all seasons.'
+        hi: 'परिसर में फहराती भगवा ध्वजा के पास टीन शेड के नीचे सुरक्षित संचित सूखा चारा व भूसा भंडार, जिससे 400+ गौवंश को वर्षभर पोषण मिलता रहता है।',
+        en: 'A large tin-roofed fodder shed beside the waving saffron flag, storing dry fodder and stacked sacks to ensure year-round nutrition for 400+ sheltered cattle.'
       }
     },
     {
       slot: '0005',
-      placeholder: 'assets/placeholders/0005.svg',
-      tag: { hi: 'जल सेवा', en: 'Water Service' },
-      title: { hi: 'स्वच्छ पेयजल कुंड एवं नियमित सफाई', en: 'Clean Drinking Water Troughs' },
+      src: 'assets/gallery/0005.jpg',
+      fit: 'contain',
+      pos: 'center center',
+      tag: { hi: 'पक्षी सेवा', en: 'Bird Sanctuary' },
+      title: { hi: 'गौशाला परिसर में बहुमंजिला पक्षी घर (चबूतरा)', en: 'Multi-Tier Bird Tower (Chabutra)' },
       comment: {
-        hi: 'गौशाला परिसर में 24 घंटे ताजे व स्वच्छ पीने के पानी के कुंड तथा उनकी दैनिक धुलाई व्यवस्था।',
-        en: 'Fresh, clean water troughs maintained and refilled round the clock across the gaushala campus.'
+        hi: 'गौ सेवा के साथ-साथ जीव दया के प्रतीक स्वरूप परिसर में निर्मित भव्य रंगीन बहुमंजिला पक्षी निवास (चबूतरा), जिसमें सैकड़ों पक्षियों के लिए सुरक्षित आवास उपलब्ध है।',
+        en: 'A tall, colorful multi-tiered bird tower (Chabutra) built on the Gaushala campus as a symbol of compassion for all creatures, offering shelter to hundreds of birds.'
       }
     },
     {
       slot: '0006',
-      placeholder: 'assets/placeholders/0006.svg',
-      tag: { hi: 'स्वास्थ्य रक्षा', en: 'Health Care' },
-      title: { hi: 'वृद्ध व घायल गौवंश की चिकित्सा सेवा', en: 'Veterinary Care for Injured Cows' },
+      src: 'assets/gallery/0006.jpg',
+      fit: 'cover',
+      pos: 'center 22%',
+      tag: { hi: 'कथा आयोजन', en: 'Katha Event' },
+      title: { hi: 'गौ शाला में कथा आयोजन', en: 'Katha Event at Gaushala' },
       comment: {
-        hi: 'आश्रयहीन, वृद्ध एवं घायल गौवंश का समय पर पशु चिकित्सकों द्वारा उपचार और विशेष पोषण देखभाल।',
-        en: 'Timely veterinary treatment, wound care, and special recovery nutrition for rescued and aged cattle.'
+        hi: 'Aceo सर चित्तौड़ गढ़ राकेश जी पुरोहित द्वारा गौ शाला में कथा आयोजन.',
+        en: 'Katha event organized at the Gaushala by ACEO Chittorgarh Shri Rakesh Ji Purohit.'
       }
     },
     {
       slot: '0007',
-      placeholder: 'assets/placeholders/0007.svg',
-      tag: { hi: 'वार्षिक पर्व', en: 'Festival' },
-      title: { hi: 'श्रीकृष्ण जन्माष्टमी पावन गौ पूजन', en: 'Janmashtami Sacred Gau Puja' },
+      src: 'assets/gallery/0007.jpg',
+      fit: 'cover',
+      pos: 'center 22%',
+      tag: { hi: 'जनसम्पर्क', en: 'Public Outreach' },
+      title: { hi: 'भीलवाड़ा विधायक श्री अशोक कुमार कोठारी से भेंट', en: 'Meeting with Bhilwara MLA Shri Ashok Kumar Kothari' },
       comment: {
-        hi: 'जन्माष्टमी महोत्सव पर पारंपरिक गौ पूजन, भजन-कीर्तन और समूचे गौवंश के लिए विशेष महाभोग।',
-        en: 'Traditional Gau Puja, devotional kirtan, and festive feast arranged for cows during Janmashtami.'
+        hi: 'गौशाला के विकास एवं विस्तार कार्यों हेतु हुरा बा और संस्थान प्रतिनिधिमंडल ने भीलवाड़ा विधायक श्री अशोक कुमार कोठारी से मुलाकात कर सहयोग का आश्वासन प्राप्त किया।',
+        en: 'Hura Ba and the Gaushala delegation met Bhilwara MLA Shri Ashok Kumar Kothari to discuss campus development initiatives and seek support for cattle welfare.'
       }
     },
     {
       slot: '0008',
-      placeholder: 'assets/placeholders/0008.svg',
-      tag: { hi: 'अन्नकूट पर्व', en: 'Govardhan' },
-      title: { hi: 'गोवर्धन पूजा एवं पारंपरिक श्रृंगार', en: 'Govardhan Puja & Adornment' },
+      src: 'assets/gallery/0008.jpg',
+      fit: 'contain',
+      pos: 'center center',
+      tag: { hi: 'पंजीकरण प्रमाण', en: 'Registration' },
+      title: { hi: 'राजस्थान सरकार पंजीकरण प्रमाण-पत्र (25/प्रतापगढ़/2015-16)', en: 'Govt. of Rajasthan Registration Certificate' },
       comment: {
-        hi: 'कार्तिक माह में ग्रामवासियों के संग गोवर्धन पूजन, गौमाता का पावन श्रृंगार एवं सामूहिक आरती।',
-        en: 'Community Govardhan Puja celebration featuring traditional cow adornment and evening Gau Aarti.'
+        hi: 'राजस्थान संस्था रजिस्ट्रीकरण अधिनियम, 1958 के अंतर्गत दिनांक 21 दिसम्बर 2015 को जारी हुरा बां गौ सेवा संस्थान, करजू (प्रतापगढ़) का आधिकारिक पंजीकरण प्रमाण-पत्र (क्रमांक: 25/प्रतापगढ़/2015-16)।',
+        en: 'Official Registration Certificate (No. 25/Pratapgarh/2015-16) issued on 21 December 2015 under the Rajasthan Societies Registration Act, 1958 by the Registrar of Societies, Pratapgarh.'
       }
     },
     {
       slot: '0009',
-      placeholder: 'assets/placeholders/0009.svg',
-      tag: { hi: 'वैदिक यज्ञ', en: 'Vedic Yajna' },
-      title: { hi: 'गायत्री यज्ञ एवं मकर संक्रांति पुण्य दान', en: 'Gayatri Yajna & Sankranti Seva' },
+      src: 'assets/gallery/0009.jpg',
+      fit: 'contain',
+      pos: 'center center',
+      tag: { hi: 'दैनिक भास्कर • 18 जन. 2024', en: 'Dainik Bhaskar • Jan 2024' },
+      title: { hi: 'बीमार गौवंश हेतु वाहन (टेम्पो) भेंट', en: 'Rescue Tempo Donated for Injured Cattle' },
       comment: {
-        hi: 'गौवंश के उत्तम स्वास्थ्य व क्षेत्र की सुख-शांति हेतु वैदिक हवन तथा संक्रांति पर तिल-गुड़ सेवा।',
-        en: 'Vedic Gayatri Yajna prayers for cattle well-being alongside Makar Sankranti sesame and jaggery charity.'
+        hi: 'जलोदा-जागीर (बड़ीसादड़ी) समाचार (18-01-2024): भामाशाह लोकेश व्यास एवं पंकज व्यास परिवार द्वारा बीमार गौवंश के उपचार व परिवहन हेतु टेम्पो भेंट किया गया। मकर संक्रांति पर विधि-विधान से पूजन कर संस्थापक हुरा बा व पदाधिकारियों की उपस्थिति में लोकार्पण हुआ।',
+        en: 'Dainik Bhaskar (18 Jan 2024): Philanthropists Lokesh Vyas and Pankaj Vyas donated a transport tempo for rescuing and treating sick cattle. Dedicated with rituals on Makar Sankranti in the presence of Hura Ba and trust committee members.'
       }
     },
     {
       slot: '0010',
-      placeholder: 'assets/placeholders/0010.svg',
-      tag: { hi: 'करजू परिसर', en: 'Karju Campus' },
-      title: { hi: 'भक्तों का गौशाला दर्शन एवं भामाशाह सहयोग', en: 'Devotee Visits & Bhamashah Support' },
+      src: 'assets/gallery/0010.jpg',
+      fit: 'contain',
+      pos: 'center center',
+      tag: { hi: 'निहाल दैनिक • 21 फ़र. 2024', en: 'Press • Feb 2024' },
+      title: { hi: 'नाबार्ड व राजीविका स्वयं सहायता समूह द्वारा अवलोकन', en: 'NABARD & Rajeevika SHG Study Visit' },
       comment: {
-        hi: 'ग्राम करजू स्थित गौशाला में सपरिवार दर्शन करने पधारे भक्तजन एवं समाज के उदार दानदाता।',
-        en: 'Families and Bhamashah supporters visiting the Karju gaushala campus to offer seva in person.'
+        hi: 'निहाल दैनिक समाचार (21 फरवरी 2024): नाबार्ड की वाडी परियोजना के अंतर्गत स्वयं सहायता समूह की महिलाओं एवं राजीविका टीम ने हुरा बा गौशाला का भ्रमण कर वर्मी कम्पोस्ट (ग्रीन गोल्ड), पशु आहार एवं गौअमृत उत्पादों का अवलोकन किया।',
+        en: 'Nihal Dainik Samachar (21 Feb 2024): Women from self-help groups under NABARD’s Wadi project and Rajeevika visited Hura Ba Gaushala to inspect vermicompost (Green Gold), cattle feed, and Gau Amrit production.'
+      }
+    },
+    {
+      slot: '0011',
+      src: 'assets/gallery/0011.jpg',
+      fit: 'contain',
+      pos: 'center center',
+      tag: { hi: 'पत्रिका समाचार', en: 'Patrika News' },
+      title: { hi: 'गोकृपा कथा पोस्टर विमोचन व 111 गांवों में पीले चावल', en: 'Go-Kripa Katha Poster Release' },
+      comment: {
+        hi: 'राजस्थान पत्रिका समाचार: हुरा बां गौ सेवा संस्थान परिसर में 16 मार्च से आयोजित गोकृपा कथा के पोस्टर का संत सानिध्य में विमोचन किया गया। आयोजन हेतु गौ सेवकों द्वारा 111 गांवों में पीले चावल एवं पत्रिका वितरित कर निमंत्रण दिया गया।',
+        en: 'Patrika News: Launch of the Go-Kripa Katha poster beginning 16 March at the Gaushala campus. Volunteers distributed traditional yellow rice and invitation booklets across 111 surrounding villages.'
+      }
+    },
+    {
+      slot: '0012',
+      src: 'assets/gallery/0012.jpg',
+      fit: 'contain',
+      pos: 'center center',
+      tag: { hi: 'प्रशासनिक निरीक्षण', en: 'SDM Inspection' },
+      title: { hi: 'एसडीएम श्री प्रवीण मीणा द्वारा गौशाला निरीक्षण', en: 'SDM Shri Praveen Meena Inspects Gaushala' },
+      comment: {
+        hi: 'बड़ीसादड़ी समाचार: उपखंड अधिकारी (SDM) प्रवीण मीणा ने करजू स्थित हुरा बा गौसेवा संस्थान का निरीक्षण कर गौवंश हेतु पेयजल, खाद्य व्यवस्था, साफ-सफाई और चिकित्सा सुविधाओं का जायजा लिया। अध्यक्ष दयाल शर्मा, कोषाध्यक्ष नारायण जणवा, डॉ. उषा निनामा एवं गौपालक हुरा बा उपस्थित रहे।',
+        en: 'News Report: Sub-Divisional Magistrate (SDM) Praveen Meena inspected drinking water, fodder, hygiene, and veterinary care arrangements at the Karju campus alongside committee members, Dr. Usha Ninama, and Hura Ba.'
+      }
+    },
+    {
+      slot: '0013',
+      src: 'assets/gallery/0013.jpg',
+      fit: 'contain',
+      pos: 'center center',
+      tag: { hi: 'आजीविका परिषद निरीक्षण', en: 'Jaipur Team Visit' },
+      title: { hi: 'राजस्थान ग्रामीण आजीविका परिषद (जयपुर) द्वारा निरीक्षण', en: 'Rajasthan Gramin Aajeevika Parishad Inspection' },
+      comment: {
+        hi: 'बड़ीसादड़ी (16 दिसम्बर): जयपुर से आए राजस्थान ग्रामीण आजीविका परिषद के परियोजना अधिकारियों ने गौशाला की गौ-अमृत, पशु आहार एवं ग्रीनगोल्ड वर्मी कम्पोस्ट इकाई का निरीक्षण किया, साफ-सफाई की सराहना की तथा पौधारोपण व हुरा बा का मेवाड़ी परंपरा से सम्मान किया।',
+        en: 'Press Report (16 Dec): Project officers from Rajasthan Gramin Aajeevika Parishad, Jaipur inspected the Gaushala’s Gau Amrit, cattle feed, and vermicompost units, appreciated campus cleanliness, planted trees, and honored Hura Ba in Mewari tradition.'
+      }
+    },
+    {
+      slot: '0014',
+      src: 'assets/gallery/0014.jpg',
+      fit: 'contain',
+      pos: 'center center',
+      tag: { hi: 'दैनिक भास्कर • 19 जून 2018', en: 'Dainik Bhaskar • Jun 2018' },
+      title: { hi: 'साध्वी सरस्वती दीदी द्वारा टीन शेड लोकार्पण', en: 'Tin Shed Inauguration by Sadhvi Saraswati Didi' },
+      comment: {
+        hi: 'दैनिक भास्कर (19-06-2018): हुरा बा गोसेवा धाम परिसर में नवनिर्मित टीन शेड का लोकार्पण साध्वी सरस्वती दीदी द्वारा किया गया। नलवाई ग्रामवासियों ने एक ट्रॉली हरी घास भेंट की तथा पूर्व सरपंच मीठूलाल जणवा ने ₹51,000 व जम्बूकुमार पोरवाल ने ₹10,000 देने की घोषणा की।',
+        en: 'Dainik Bhaskar (19 June 2018): Sadhvi Saraswati Didi inaugurated the newly constructed tin shed with flag worship and tree planting. Nalwai villagers donated a trolley of green fodder, alongside pledges of ₹51,000 and ₹10,000.'
+      }
+    },
+    {
+      slot: '0015',
+      src: 'assets/gallery/0015.jpg',
+      fit: 'contain',
+      pos: 'center center',
+      tag: { hi: 'समाचार झलक', en: 'Press Coverage' },
+      title: { hi: 'साध्वी सरस्वती दीदी का स्वागत व ₹4 लाख सहयोग घोषणा', en: 'Sadhvi Saraswati Didi Visit & ₹4 Lakh Shed Pledge' },
+      comment: {
+        hi: 'बोहेड़ा समाचार: करजू स्थित हुरा बा गौशाला में पधारने पर साध्वी सरस्वती दीदी का सदस्यों ने माला व शाल पहनाकर स्वागत किया। साध्वी दीदी ने गौशाला के लिए लगभग ₹4 लाख मूल्य की 100 टिन छाया (शेड) देने की घोषणा की।',
+        en: 'Bohera News: Gaushala members welcomed Sadhvi Saraswati Didi with garlands and shawls during her Karju visit, where she announced 100 tin sheets (worth approx. ₹4 lakh) for cattle shelter shade.'
+      }
+    },
+    {
+      slot: '0016',
+      src: 'assets/gallery/0016.jpg',
+      fit: 'contain',
+      pos: 'center center',
+      tag: { hi: 'गणतंत्र दिवस सम्मान • 2021', en: 'Republic Day Honor • 2021' },
+      title: { hi: '26 जनवरी 2021 गणतंत्र दिवस समारोह में सम्मान', en: 'Republic Day 2021 Civic Honor' },
+      comment: {
+        hi: '26 जनवरी 2021: गणतंत्र दिवस समारोह पर जिला कलेक्टर महोदया अनुपमा जोरवाल, विधायक महोदय रामलाल मीणा एवं जिला प्रमुख इन्द्रा देवी मीणा द्वारा गौ सेवा में उत्कृष्ट कार्य हेतु संस्थान को प्रशस्ति-पत्र व स्मृति-चिह्न भेंट कर सम्मानित किया गया।',
+        en: '26 January 2021: Honored at the Republic Day celebration by District Collector Anupama Jorwal, MLA Ramlal Meena, and Zila Pramukh Indra Devi Meena for dedicated service to cattle welfare.'
+      }
+    },
+    {
+      slot: '0017',
+      src: 'assets/gallery/0017.jpg',
+      fit: 'contain',
+      pos: 'center center',
+      tag: { hi: 'चित्तौड़गढ़ भास्कर • 2071', en: 'Chittorgarh Bhaskar' },
+      title: { hi: '70 की उम्र में यह जज्बा, 60 गायों की निस्वार्थ सेवा', en: 'Positive Story: Selfless Care for 60 Cows at Age 70' },
+      comment: {
+        hi: 'चित्तौड़गढ़ भास्कर (चैत्र कृष्ण पक्ष-10, 2071 — दयाल शर्मा, बड़ीसादड़ी): करजू के 70 वर्षीय हुरा बा द्वारा लावारिस गायों को अपने कच्चे बाड़े में रखकर की जा रही निस्वार्थ सेवा पर प्रकाशित प्रेरणादायक समाचार। सेवा देखकर प्रशासन ने बाड़े को बिजली कनेक्शन, चारदीवारी व टीनशेड उपलब्ध कराने के निर्देश दिए।',
+        en: 'Chittorgarh Bhaskar (Chaitra Krishna Paksha-10, 2071): Inspiring positive story on 70-year-old Hura Ba of Karju sheltering 60 abandoned cows selflessly, prompting the administration to initiate electricity, boundary wall, and shed support.'
+      }
+    },
+    {
+      slot: '0018',
+      src: 'assets/gallery/0018.jpg',
+      fit: 'cover',
+      pos: 'center 20%',
+      tag: { hi: 'गौ-आराधना महामहोत्सव', en: 'Gau-Aradhana Mahotsav' },
+      title: { hi: 'संत-महात्माओं के सानिध्य में गौ-आराधना पुस्तिका विमोचन', en: 'Gau-Aradhana Booklet with Revered Saints' },
+      comment: {
+        hi: 'भगवा वस्त्रधारी संत-महात्माओं एवं वरिष्ठ गौ सेवक के साथ “गौ-आराधना महामहोत्सव” की आमंत्रण/सहयोग पुस्तिका का शुभ क्षण।',
+        en: 'Revered saffron-clad saints and a senior Gau Sevak presenting the “Gau-Aradhana Mahamahotsav” booklet during an evening Gaushala gathering.'
+      }
+    },
+    {
+      slot: '0019',
+      src: 'assets/gallery/0019.jpg',
+      fit: 'cover',
+      pos: 'center 28%',
+      tag: { hi: 'प्रारंभिक झलक', en: 'Early Days' },
+      title: { hi: 'गौशाला के प्रारंभिक दिनों में भक्त परिवार का दर्शन', en: 'Devotee Family Visit in Early Gaushala Days' },
+      comment: {
+        hi: 'खुले परिसर में गौवंश एवं संस्थापक हुरा बा के संग प्रातःकालीन गौ दर्शन हेतु पधारे श्रद्धालु परिवारजन।',
+        en: 'A visiting devotee family meeting founder Hura Ba amidst the rescued indigenous cattle herd during the Gaushala’s formative days.'
+      }
+    },
+    {
+      slot: '0020',
+      src: 'assets/gallery/0020.jpg',
+      fit: 'cover',
+      pos: 'center 22%',
+      tag: { hi: 'सेवा संकल्प', en: 'Early Journey' },
+      title: { hi: 'गौवंश के संग संस्थापक हुरा बा की प्रारंभिक तस्वीर', en: 'Founder Hura Ba with the Rescued Herd' },
+      comment: {
+        hi: 'गौशाला के शुरुआती समय की ऐतिहासिक तस्वीर — हरे-भरे क्षेत्र में अपने आश्रित गौवंश की देखभाल करते संस्थापक हुरा बा।',
+        en: 'A cherished early photograph capturing founder Hura Ba amidst lush greenery alongside the large herd of sheltered cows he cared for tirelessly.'
+      }
+    },
+    {
+      slot: '0021',
+      src: 'assets/gallery/0021.jpg',
+      fit: 'cover',
+      pos: 'center 25%',
+      tag: { hi: 'गौ दर्शन', en: 'Shelter Visit' },
+      title: { hi: 'गौवंश संरक्षण परिसर में हुरा बा व अतिथि का अवलोकन', en: 'Inspecting the Sheltered Herd with Hura Ba' },
+      comment: {
+        hi: 'प्रारंभिक दिनों में आश्रयस्थल में विचरण करते एवं विश्राम करते गौवंश का हुरा बा के साथ निरीक्षण करते सहयोगी अतिथि।',
+        en: 'A supporter visiting the open cattle enclosure with Hura Ba, surrounded by calmly resting and grazing indigenous cows.'
+      }
+    },
+    {
+      slot: '0022',
+      src: 'assets/gallery/0022.jpg',
+      fit: 'cover',
+      pos: 'center 52%',
+      tag: { hi: 'गौवंश आश्रय', en: 'Cattle Sanctuary' },
+      title: { hi: 'संस्थान परिसर में सुरक्षित व शांत देसी गौवंश समूह', en: 'Calm Herd of Sheltered Indigenous Cattle' },
+      comment: {
+        hi: 'प्रारंभिक काल में हुरा बा गौशाला के सुरक्षित खुले बाड़े में विश्राम एवं विचरण करते अनेक देसी गायें व बछड़े।',
+        en: 'Dozens of rescued indigenous cows and calves resting peacefully inside the open Gaushala enclosure during the shelter’s early years.'
       }
     }
   ];
@@ -568,7 +732,8 @@
       slideLabel: (n, total) => `${total} में से ${n}`,
       markerLabel: (n, title) => `फोटो ${n}: ${title}`,
       statusText: (n, total, title) => `फोटो ${n} / ${total}: ${title}`,
-      openPhotoHint: 'बड़ा दृश्य और पूरा विवरण देखने के लिए क्लिक करें'
+      openPhotoHint: 'बड़ा दृश्य और पूरा विवरण देखने के लिए क्लिक करें',
+      fullViewHint: 'बड़ा देखें ↗'
     },
     en: {
       carouselLabel: 'Gaushala photo carousel',
@@ -579,14 +744,14 @@
       slideLabel: (n, total) => `${n} of ${total}`,
       markerLabel: (n, title) => `Go to slide ${n}: ${title}`,
       statusText: (n, total, title) => `Slide ${n} of ${total}: ${title}`,
-      openPhotoHint: 'Click to view larger image and comment'
+      openPhotoHint: 'Click to view larger image and description',
+      fullViewHint: 'Open full ↗'
     }
   };
 
   let galleryItems = DEFAULT_GALLERY_ITEMS.map((item) => ({
     ...item,
-    src: item.placeholder,
-    isUploaded: false
+    isUploaded: true
   }));
 
   const galleryCarousel = $('#galleryCarousel');
@@ -733,7 +898,7 @@
         cardLink.setAttribute('aria-label', `${titleText} — ${ui.openPhotoHint}`);
 
         const media = document.createElement('div');
-        media.className = 'gallery-card__media';
+        media.className = item.fit === 'contain' ? 'gallery-card__media is-contain' : 'gallery-card__media';
         const img = document.createElement('img');
         img.src = item.src;
         img.alt = titleText;
@@ -741,6 +906,7 @@
         img.height = 600;
         img.loading = 'lazy';
         img.decoding = 'async';
+        if (item.pos) img.style.objectPosition = item.pos;
 
         const numBadge = document.createElement('span');
         numBadge.className = 'gallery-card__num tabular';
@@ -800,7 +966,7 @@
 
     if (galleryPageGrid) {
       galleryPageGrid.replaceChildren();
-      galleryItems.slice(0, 10).forEach((item) => {
+      galleryItems.forEach((item) => {
         const titleText = item.title[currentLang];
         const commentText = item.comment[currentLang];
         const tagText = item.tag[currentLang];
@@ -809,8 +975,15 @@
         gridCard.className = 'gallery-grid-card';
         gridCard.id = `photo-${item.slot}`;
 
+        const mediaLink = document.createElement('a');
+        mediaLink.href = item.src;
+        mediaLink.target = '_blank';
+        mediaLink.rel = 'noopener noreferrer';
+        mediaLink.className = 'gallery-grid-card__media-link';
+        mediaLink.setAttribute('aria-label', `${titleText} — ${ui.openPhotoHint}`);
+
         const gridMedia = document.createElement('div');
-        gridMedia.className = 'gallery-grid-card__media';
+        gridMedia.className = item.fit === 'contain' ? 'gallery-grid-card__media is-contain' : 'gallery-grid-card__media';
         const gridImg = document.createElement('img');
         gridImg.src = item.src;
         gridImg.alt = titleText;
@@ -818,7 +991,12 @@
         gridImg.height = 600;
         gridImg.loading = 'lazy';
         gridImg.decoding = 'async';
-        gridMedia.appendChild(gridImg);
+        if (item.pos) gridImg.style.objectPosition = item.pos;
+        const zoomChip = document.createElement('span');
+        zoomChip.className = 'gallery-grid-card__zoom';
+        zoomChip.textContent = ui.fullViewHint;
+        gridMedia.append(gridImg, zoomChip);
+        mediaLink.appendChild(gridMedia);
 
         const caption = document.createElement('div');
         caption.className = 'gallery-grid-card__caption';
@@ -840,7 +1018,7 @@
         gridComment.textContent = commentText;
 
         caption.append(meta, gridTitle, gridComment);
-        gridCard.append(gridMedia, caption);
+        gridCard.append(mediaLink, caption);
         galleryPageGrid.appendChild(gridCard);
       });
     }
@@ -1004,7 +1182,7 @@
     renderGalleryContent({ resetPosition: false });
   }
 
-  /* Load user photos from assets/gallery/ (0001..0010) via server manifest */
+  /* Load gallery photos from assets/gallery/ via server manifest */
   (async () => {
     try {
       const resp = await fetch('./gallery-manifest.json', { cache: 'no-store' });
@@ -1021,8 +1199,9 @@
         const uploadedSrc = uploadedMap[base.slot];
         return {
           slot: base.slot,
-          placeholder: base.placeholder,
-          src: uploadedSrc || base.placeholder,
+          src: uploadedSrc || base.src,
+          fit: base.fit || 'cover',
+          pos: base.pos || 'center center',
           isUploaded: Boolean(uploadedSrc),
           tag: {
             hi: cap.tag?.hi || base.tag.hi,
@@ -1039,11 +1218,11 @@
         };
       });
 
-      galleryItems = uploadedCount >= 5 ? merged.filter((item) => item.isUploaded) : merged;
+      galleryItems = uploadedCount >= 1 ? merged.filter((item) => item.isUploaded) : merged;
       settledIndex = 0;
       renderGalleryContent({ resetPosition: true });
     } catch {
-      /* Static fallback already rendered */
+      /* Default gallery items already rendered */
     }
   })();
 

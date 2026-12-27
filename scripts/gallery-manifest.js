@@ -1,10 +1,10 @@
 const fs = require('node:fs');
 const path = require('node:path');
 
-const GALLERY_FILE_RE = /^(00(?:0[1-9]|10))\.(jpg|jpeg|png|webp|avif)$/i;
+const GALLERY_FILE_RE = /^(\d{4})\.(jpg|jpeg|png|webp|avif)$/i;
 
 /**
- * Scan assets/gallery for numbered images (0001..0010) and optional captions.json.
+ * Scan assets/gallery for numbered images (0001..9999) and optional captions.json.
  */
 function buildGalleryManifest(rootDir, callback) {
   const galleryDir = path.join(rootDir, 'assets', 'gallery');
