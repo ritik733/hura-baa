@@ -78,7 +78,6 @@
       commTitle: 'सेवा में समर्पित प्रमुख पदाधिकारी',
       commDesc: 'संस्थान के संचालन, गौशाला दर्शन, चारा दान अथवा किसी भी जानकारी के लिए सीधे सम्पर्क करें।',
       rolePresident: 'अध्यक्ष',
-      roleSecretary: 'मंत्री',
       roleTreasurer: 'कोषाध्यक्ष',
       roleManager: 'प्रबन्धक',
       helpTitle: 'गौ सेवक सहायता एवं व्हाट्सएप हेल्पलाइन',
@@ -96,11 +95,11 @@
       galleryTitle: 'पावन गौ सेवा के सजीव दर्शन',
       galleryDesc: 'संस्थान में 400+ गौवंश की दैनिक देखभाल, हरा चारा, लापसी भोग और पावन उत्सवों की झलकियाँ।',
       galleryViewAll: 'सभी फोटो देखें',
-      galleryHint: 'सभी 22 फोटो, सम्मान, प्रमाण-पत्र एवं समाचार विवरण देखने के लिए ऊपर दिए गए बटन पर क्लिक करें।',
+      galleryHint: 'सभी फोटो, सम्मान, प्रमाण-पत्र एवं समाचार विवरण देखने के लिए ऊपर दिए गए बटन पर क्लिक करें।',
       galleryModalEyebrow: 'हुरा बा गौ सेवा संस्थान • फोटो संग्रह',
       galleryModalTitle: 'सम्पूर्ण गौ सेवा फोटो गैलरी',
       galleryBackHome: '← मुख्य पृष्ठ पर वापस जाएं',
-      galleryPageDesc: 'यहाँ संस्थान की 22 प्रमुख सेवा झलकियाँ, सम्मान, प्रमाण-पत्र एवं समाचार संग्रह प्रत्येक फोटो के विवरण सहित दिया गया है।'
+      galleryPageDesc: 'यहाँ संस्थान की प्रमुख सेवा झलकियाँ, सम्मान, प्रमाण-पत्र एवं समाचार संग्रह प्रत्येक फोटो के विवरण सहित दिया गया है।'
     },
     en: {
       skip: 'Skip to main content',
@@ -166,7 +165,6 @@
       commTitle: 'Dedicated Leadership & Office Bearers',
       commDesc: 'Reach out directly for gaushala visits, fodder donations, or trust inquiries.',
       rolePresident: 'President',
-      roleSecretary: 'Secretary',
       roleTreasurer: 'Treasurer',
       roleManager: 'Manager',
       helpTitle: 'Gau Sevak Help & WhatsApp Helpline',
@@ -184,11 +182,11 @@
       galleryTitle: 'Glimpses of Daily Gau Seva',
       galleryDesc: 'Moments of daily care, green fodder service, shelter life, and sacred festivals for 400+ cows & calves.',
       galleryViewAll: 'View All',
-      galleryHint: 'Click “View All” above to open the gallery page with all 22 photos, honors, certificates, and press clippings.',
+      galleryHint: 'Click “View All” above to open the gallery page with all photos, honors, certificates, and press clippings.',
       galleryModalEyebrow: 'Hura Ba Gau Seva Sansthan • Photo Collection',
       galleryModalTitle: 'Full Gau Seva Photo Gallery',
       galleryBackHome: '← Back to Home',
-      galleryPageDesc: 'Browse 22 featured Gaushala photos, honors, official registration certificate, and press clippings with full descriptions.'
+      galleryPageDesc: 'Browse featured Gaushala photos, honors, official registration certificate, and press clippings with full descriptions.'
     }
   };
 
@@ -665,11 +663,11 @@
       src: 'assets/gallery/0018.jpg',
       fit: 'cover',
       pos: 'center 20%',
-      tag: { hi: 'गौ-आराधना महामहोत्सव', en: 'Gau-Aradhana Mahotsav' },
-      title: { hi: 'संत-महात्माओं के सानिध्य में गौ-आराधना पुस्तिका विमोचन', en: 'Gau-Aradhana Booklet with Revered Saints' },
+      tag: { hi: 'गौ सेवा अभियान', en: 'Gau Seva Campaign' },
+      title: { hi: 'गो सेवा अभियान पोस्टर विमोचन', en: 'Gau Seva Campaign Poster Presentation' },
       comment: {
-        hi: 'भगवा वस्त्रधारी संत-महात्माओं एवं वरिष्ठ गौ सेवक के साथ “गौ-आराधना महामहोत्सव” की आमंत्रण/सहयोग पुस्तिका का शुभ क्षण।',
-        en: 'Revered saffron-clad saints and a senior Gau Sevak presenting the “Gau-Aradhana Mahamahotsav” booklet during an evening Gaushala gathering.'
+        hi: 'स्वामी श्री जगदीश गोपाला चार्य जी महाराज गो सेवा अभियान का पोस्टर देते हुए',
+        en: 'Swami Shri Jagdish Gopalacharya Ji Maharaj presenting the Gau Seva Abhiyan poster.'
       }
     },
     {
