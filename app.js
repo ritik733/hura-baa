@@ -33,7 +33,7 @@
       ctaWhatsappHero: 'व्हाट्सएप: 8905912191',
       heroEyebrow: '॥ जय गौ माता ॥ • स्थापना वर्ष 2015 • 80G प्रमाणित',
       heroTitle: 'हुरा बा गौ सेवा संस्थान',
-      heroSubtitle: '400 या इससे अधिक गौवंश का पावन आश्रय — करजू, जिला प्रतापगढ़ (राजस्थान)। “गौ माता की सेवा साक्षात् परमात्मा की सेवा के समान है।”',
+      heroSubtitle: '600+ गौवंश का पावन आश्रय — करजू, जिला प्रतापगढ़ (राजस्थान)। “गौ माता की सेवा साक्षात् परमात्मा की सेवा के समान है।”',
       stat1: 'संरक्षित गौवंश',
       stat2: 'स्थापना वर्ष',
       stat3: 'आयकर छूट प्राप्त',
@@ -45,7 +45,7 @@
       aboutEyebrow: 'हमारा परिचय एवं संकल्प',
       aboutTitle: 'तन, मन और धन से समर्पित निस्वार्थ गौ सेवा',
       aboutP1: 'ग्राम करजू (प्रतापगढ़, राजस्थान) में वर्ष 2015 से संचालित हुरा बा गौ सेवा संस्थान आश्रयहीन, वृद्ध एवं घायल गौवंश को सुरक्षित आश्रय, स्वच्छ जल, पौष्टिक चारा और प्रेमपूर्ण देखभाल प्रदान करने हेतु समर्पित है।',
-      aboutP2: 'आपके एवं समाज के उदार भामाशाहों के सहयोग से आज संस्थान में 400 या इससे अधिक गौवंश की नियमित सेवा संभव हो पा रही है। संस्थान धारा 80G के तहत पंजीकृत है, जिससे आयकरदाता अपने दान पर नियमानुसार आयकर छूट प्राप्त कर सकते हैं।',
+      aboutP2: 'आपके एवं समाज के उदार भामाशाहों के सहयोग से आज संस्थान में 600+ गौवंश की नियमित सेवा संभव हो पा रही है। संस्थान धारा 80G के तहत पंजीकृत है, जिससे आयकरदाता अपने दान पर नियमानुसार आयकर छूट प्राप्त कर सकते हैं।',
       quoteText: '“गौ माता की कृपा आप एवं आपके परिवार पर सदैव बनी रहे, ईश्वरीय कृपा से आप इसी तरह दान-पुण्य करते रहें। गौ माता की सेवा साक्षात् परमात्मा की सेवा के समान है।”',
       quoteFooter: '— हुरा बा गौ सेवा संस्थान परिवार, करजू',
       muhimTag: 'गौ शाला की विशेष मुहिम',
@@ -57,7 +57,7 @@
       seva1Title: 'लापसी, गुड़ व हरा चारा सेवा',
       seva1Desc: 'गौवंश को प्रतिदिन ताजी हरी घास, पौष्टिक सूखा चारा एवं जन्मदिन व शुभ अवसरों पर लापसी व गुड़ का भोग अर्पित किया जाता है।',
       seva1Cta: '₹1,100 से भोग सेवा करें →',
-      seva2Title: '400+ गौवंश आश्रय व संरक्षण',
+      seva2Title: '600+ गौवंश आश्रय व संरक्षण',
       seva2Desc: 'बेसहारा, वृद्ध और बीमार गौवंश के लिए स्वच्छ छायादार शेड, पेयजल व्यवस्था और समय-समय पर स्वास्थ्य देखभाल की निरंतर सेवा।',
       seva2Cta: '₹5,100 से मासिक सहयोग करें →',
       seva3Title: 'गौ पूजन, यज्ञ व वार्षिक उत्सव',
@@ -93,13 +93,55 @@
       navGallery: 'गैलरी',
       galleryEyebrow: 'गौशाला सेवा झलकियाँ',
       galleryTitle: 'पावन गौ सेवा के सजीव दर्शन',
-      galleryDesc: 'संस्थान में 400+ गौवंश की दैनिक देखभाल, हरा चारा, लापसी भोग और पावन उत्सवों की झलकियाँ।',
+      galleryDesc: 'संस्थान में 600+ गौवंश की दैनिक देखभाल, हरा चारा, लापसी भोग और पावन उत्सवों की झलकियाँ।',
       galleryViewAll: 'सभी फोटो देखें',
       galleryHint: 'सभी फोटो, सम्मान, प्रमाण-पत्र एवं समाचार विवरण देखने के लिए ऊपर दिए गए बटन पर क्लिक करें।',
       galleryModalEyebrow: 'हुरा बा गौ सेवा संस्थान • फोटो संग्रह',
       galleryModalTitle: 'सम्पूर्ण गौ सेवा फोटो गैलरी',
       galleryBackHome: '← मुख्य पृष्ठ पर वापस जाएं',
-      galleryPageDesc: 'यहाँ संस्थान की प्रमुख सेवा झलकियाँ, सम्मान, प्रमाण-पत्र एवं समाचार संग्रह प्रत्येक फोटो के विवरण सहित दिया गया है।'
+      galleryPageDesc: 'यहाँ संस्थान की प्रमुख सेवा झलकियाँ, सम्मान, प्रमाण-पत्र एवं समाचार संग्रह प्रत्येक फोटो के विवरण सहित दिया गया है।',
+      honorsEyebrow: 'मान्यता एवं जन-विश्वास',
+      honorsTitle: 'सरकारी पंजीकरण, सम्मान एवं समाचार',
+      honorsDesc: 'प्रशासनिक सम्मान, आधिकारिक प्रमाण-पत्र एवं प्रमुख समाचार-पत्रों में प्रकाशित गौशाला के सेवा कार्य — किसी भी कार्ड पर क्लिक करके बड़ा देखें।',
+      honorPill1: 'सम्मान • 2021',
+      honorTitle1: 'गणतंत्र दिवस पर प्रशासनिक सम्मान',
+      honorDesc1: 'कलेक्टर अनुपमा जोरवाल, विधायक रामलाल मीणा व जिला प्रमुख इन्द्रा देवी मीणा द्वारा सम्मानित।',
+      honorPill2: 'सरकारी पंजीकरण',
+      honorTitle2: 'पंजीकरण प्रमाण-पत्र (2015-16)',
+      honorDesc2: 'क्रमांक 25/प्रतापगढ़/2015-16 • राजस्थान संस्था रजिस्ट्रीकरण अधिनियम, 1958 के अंतर्गत।',
+      honorPill3: 'दैनिक भास्कर',
+      honorTitle3: 'बीमार गौवंश हेतु वाहन (टेम्पो) भेंट',
+      honorDesc3: '18 जनवरी 2024: भामाशाह परिवार द्वारा उपचार एवं परिवहन हेतु समर्पित वाहन का लोकार्पण।',
+      honorPill4: 'चित्तौड़गढ़ भास्कर',
+      honorTitle4: '70 की उम्र में निस्वार्थ सेवा का जज्बा',
+      honorDesc4: 'शुरुआती दौर से लावारिस गौवंश के संरक्षण की प्रेरणादायक कहानी जिसने प्रशासन को जोड़ा।',
+      honorsViewAll: 'सभी समाचार व प्रमाण-पत्र देखें →',
+      copyShort: 'कॉपी',
+      upiPayBtn: 'UPI ऐप से सीधे पे करें',
+      helpWaBtn: 'व्हाट्सएप: 8905912191',
+      helpCallBtn: 'अन्य सम्पर्क: 7340047809',
+      shareBtn: 'वेबसाइट शेयर करें',
+      footerMotto: '॥ गौ सेवा राष्ट्र सेवा ॥ • स्था. 2015',
+      footerBlessing: 'गौ शाला परिवार आपके दीर्घायु व स्वस्थ जीवन की कामना करता है। आप तन, मन और धन से गौ सेवा में लगे रहें — जय गौ माता!',
+      footerLinksTitle: 'त्वरित लिंक',
+      footerInfoTitle: 'आधिकारिक विवरण',
+      waLabel: 'व्हाट्सएप',
+      emailShort: 'ईमेल',
+      footerCopy: 'हुरा बा गौ सेवा संस्थान, करजू (प्रतापगढ़)। सर्वाधिकार सुरक्षित।',
+      waFabLabel: 'व्हाट्सएप / रसीद',
+      stickyDonate: 'दान करें',
+      stickyWhatsapp: 'व्हाट्सएप',
+      qrModalTitle: 'हुरा बा गौ सेवा संस्थान — UPI QR',
+      qrModalNote: 'भुगतान के बाद 8905912191 व्हाट्सएप पर स्क्रीनशॉट भेजकर 80G रसीद प्राप्त करें।',
+      qrDownload: 'QR डाउनलोड करें',
+      qrSendShot: 'स्क्रीनशॉट भेजें',
+      filterAll: 'सभी',
+      filterPhotos: 'गौशाला फोटो',
+      filterHonors: 'सम्मान व प्रमाण-पत्र',
+      filterPress: 'समाचार कतरनें',
+      lbZoomIn: 'ज़ूम करें',
+      lbZoomOut: 'फिट करें',
+      lbRaw: 'मूल इमेज ↗'
     },
     en: {
       skip: 'Skip to main content',
@@ -120,7 +162,7 @@
       ctaWhatsappHero: 'WhatsApp: 8905912191',
       heroEyebrow: '॥ Jai Gau Mata ॥ • Est. 2015 • 80G Certified',
       heroTitle: 'Hura Ba Gau Seva Sansthan',
-      heroSubtitle: 'A compassionate shelter for 400+ cows & calves in Karju, Pratapgarh (Rajasthan). “Serving Gau Mata is equal to serving the Divine.”',
+      heroSubtitle: 'A compassionate shelter for 600+ cows & calves in Karju, Pratapgarh (Rajasthan). “Serving Gau Mata is equal to serving the Divine.”',
       stat1: 'Sheltered Cattle',
       stat2: 'Established',
       stat3: 'Tax Exemption',
@@ -132,7 +174,7 @@
       aboutEyebrow: 'About Our Mission',
       aboutTitle: 'Selfless Gau Seva with Heart, Body & Resources',
       aboutP1: 'Operating since 2015 in Village Karju (Pratapgarh, Rajasthan), Hura Ba Gau Seva Sansthan is dedicated to sheltering abandoned, elderly, and injured cows with clean water, fresh fodder, and loving care.',
-      aboutP2: 'With the generosity of devotees and Bhamashahs, over 400+ cows and calves are served every day. The Sansthan is registered under Section 80G, enabling eligible taxpayers to claim income tax deductions.',
+      aboutP2: 'With the generosity of devotees and Bhamashahs, 600+ cows and calves are served every day. The Sansthan is registered under Section 80G, enabling eligible taxpayers to claim income tax deductions.',
       quoteText: '“May Gau Mata’s blessings always remain with you and your family. Serving Gau Mata is equal to serving the Supreme Divine.”',
       quoteFooter: '— Hura Ba Gau Seva Sansthan Family, Karju',
       muhimTag: 'Special Gaushala Campaign',
@@ -144,7 +186,7 @@
       seva1Title: 'Lapsi, Jaggery & Green Fodder',
       seva1Desc: 'Fresh green grass, dry fodder, and special jaggery & lapsi bhog offered daily and on birthdays or family occasions.',
       seva1Cta: 'Sponsor Bhog ₹1,100 →',
-      seva2Title: '400+ Cattle Shelter & Care',
+      seva2Title: '600+ Cattle Shelter & Care',
       seva2Desc: 'Clean shaded sheds, drinking water, and regular health care for elderly, rescued, and sheltered cows and calves.',
       seva2Cta: 'Monthly Support ₹5,100 →',
       seva3Title: 'Gau Puja, Yajna & Festivals',
@@ -180,13 +222,55 @@
       navGallery: 'Gallery',
       galleryEyebrow: 'Gaushala Photo Gallery',
       galleryTitle: 'Glimpses of Daily Gau Seva',
-      galleryDesc: 'Moments of daily care, green fodder service, shelter life, and sacred festivals for 400+ cows & calves.',
+      galleryDesc: 'Moments of daily care, green fodder service, shelter life, and sacred festivals for 600+ cows & calves.',
       galleryViewAll: 'View All',
       galleryHint: 'Click “View All” above to open the gallery page with all photos, honors, certificates, and press clippings.',
       galleryModalEyebrow: 'Hura Ba Gau Seva Sansthan • Photo Collection',
       galleryModalTitle: 'Full Gau Seva Photo Gallery',
       galleryBackHome: '← Back to Home',
-      galleryPageDesc: 'Browse featured Gaushala photos, honors, official registration certificate, and press clippings with full descriptions.'
+      galleryPageDesc: 'Browse featured Gaushala photos, honors, official registration certificate, and press clippings with full descriptions.',
+      honorsEyebrow: 'Recognition & Trust',
+      honorsTitle: 'Govt. Registration, Honors & Press',
+      honorsDesc: 'Official registration proof, civic honors, and newspaper coverage of our Gaushala — tap any card to view larger.',
+      honorPill1: 'Honor • 2021',
+      honorTitle1: 'Republic Day Civic Honor',
+      honorDesc1: 'Honored by District Collector Anupama Jorwal, MLA Ramlal Meena, and Zila Pramukh Indra Devi Meena.',
+      honorPill2: 'Govt. Registered',
+      honorTitle2: 'Registration Certificate (2015-16)',
+      honorDesc2: 'Reg. No. 25/Pratapgarh/2015-16 under the Rajasthan Societies Registration Act, 1958.',
+      honorPill3: 'Dainik Bhaskar',
+      honorTitle3: 'Rescue Tempo Donated for Cattle',
+      honorDesc3: '18 Jan 2024: Dedicated transport vehicle donated by Bhamashah supporters for injured cows.',
+      honorPill4: 'Chittorgarh Bhaskar',
+      honorTitle4: 'Selfless Seva of 60 Cows at Age 70',
+      honorDesc4: 'Inspiring early story of Hura Ba’s devotion that brought community and official support.',
+      honorsViewAll: 'View All Press & Honors →',
+      copyShort: 'Copy',
+      upiPayBtn: 'Pay via UPI App',
+      helpWaBtn: 'WhatsApp: 8905912191',
+      helpCallBtn: 'Call: 7340047809',
+      shareBtn: 'Share Website',
+      footerMotto: '॥ Gau Seva Rashtra Seva ॥ • Est. 2015',
+      footerBlessing: 'May Gau Mata bless you and your family with good health, peace, and prosperity. Jai Gau Mata!',
+      footerLinksTitle: 'Quick Links',
+      footerInfoTitle: 'Official Details',
+      waLabel: 'WhatsApp',
+      emailShort: 'Email',
+      footerCopy: 'Hura Ba Gau Seva Sansthan, Karju (Pratapgarh). All rights reserved.',
+      waFabLabel: 'WhatsApp / Receipt',
+      stickyDonate: 'Donate',
+      stickyWhatsapp: 'WhatsApp',
+      qrModalTitle: 'Hura Ba Gau Seva Sansthan — UPI QR',
+      qrModalNote: 'After payment, share the screenshot on WhatsApp 8905912191 to receive your 80G receipt.',
+      qrDownload: 'Download QR',
+      qrSendShot: 'Send Screenshot',
+      filterAll: 'All',
+      filterPhotos: 'Gaushala Photos',
+      filterHonors: 'Honors & Docs',
+      filterPress: 'Press Clippings',
+      lbZoomIn: 'Zoom In',
+      lbZoomOut: 'Fit View',
+      lbRaw: 'Full Image ↗'
     }
   };
 
@@ -342,6 +426,18 @@
   const previewPurpose = $('#previewPurpose');
   const previewAmount = $('#previewAmount');
   const previewMode = $('#previewMode');
+  const upiPayBtn = $('#upiPayBtn');
+  const upiPayAmount = $('#upiPayAmount');
+
+  const UPI_BASE = 'upi://pay?pa=eazypay.8PH1Q20ACMDDP3N@icici&pn=M%2FS.HURA%20BA%20GAUSEVA%20SANSTHAN&tr=EZYS8905912191&cu=INR&mc=8398';
+  const updateUpiLink = (val) => {
+    if (!upiPayBtn) return;
+    const clean = Math.max(0, Math.round(Number(val) || 0));
+    upiPayBtn.href = clean > 0 ? `${UPI_BASE}&am=${clean}` : UPI_BASE;
+    if (upiPayAmount) {
+      upiPayAmount.textContent = clean > 0 ? `(${formatINR(clean)}) ↗` : '↗';
+    }
+  };
 
   const updatePreview = () => {
     if (previewName) previewName.textContent = donorName?.value.trim() || 'आपका शुभ नाम';
@@ -349,6 +445,7 @@
     if (previewPurpose) previewPurpose.textContent = sevaPurpose?.value || 'गौ सेवा सहयोग';
     if (previewAmount) previewAmount.textContent = `${formatINR(donorAmount?.value || 0)}/-`;
     if (previewMode) previewMode.textContent = paymentMode?.value || 'UPI / QR स्कैन';
+    updateUpiLink(donorAmount?.value || 0);
   };
 
   const selectAmount = (val, hiText, enText) => {
@@ -356,8 +453,8 @@
     if (donorAmount) donorAmount.value = String(clean);
     chips.forEach((c) => c.classList.toggle('is-selected', Number(c.dataset.amount) === clean));
     if (amountImpact) {
-      const hi = hiText || 'आपके स्वेच्छा दान से 400+ गौवंश के चारे व संरक्षण में सहयोग मिलेगा।';
-      const en = enText || 'Your voluntary gift supports fodder and care for 400+ cows & calves.';
+      const hi = hiText || 'आपके स्वेच्छा दान से 600+ गौवंश के चारे व संरक्षण में सहयोग मिलेगा।';
+      const en = enText || 'Your voluntary gift supports fodder and care for 600+ cows & calves.';
       amountImpact.innerHTML = `<strong class="tabular">${formatINR(clean)}</strong> — <span class="bi-hi">${hi}</span><span class="bi-en">${en}</span>`;
     }
     updatePreview();
@@ -446,9 +543,45 @@
   $('#openQrModal')?.addEventListener('click', openQr);
   $('#zoomQrBtn')?.addEventListener('click', openQr);
   $$('[data-close-modal]').forEach((el) => el.addEventListener('click', closeModals));
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeModals();
+
+  /* One-click Website Share (Web Share API with WhatsApp fallback) */
+  $$('[data-share-site]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const shareUrl = 'https://hura-baa.vercel.app/';
+      const shareTitle = 'हुरा बा गौ सेवा संस्थान, करजू (प्रतापगढ़)';
+      const shareText = 'हुरा बा गौ सेवा संस्थान (स्था. 2015, 80G प्रमाणित) — 600+ गौवंश की निःस्वार्थ सेवा। देखें व सहयोग करें:';
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: shareTitle, text: shareText, url: shareUrl });
+          return;
+        } catch (err) {
+          if (err && err.name === 'AbortError') return;
+        }
+      }
+      window.open(`https://wa.me/?text=${encodeURIComponent(`${shareText}\n${shareUrl}`)}`, '_blank', 'noopener,noreferrer');
+    });
   });
+
+  /* Helper: Emit WebP <picture> with JPG fallback when available */
+  const createOptimizedPicture = (src, alt, { loading = 'lazy', pos = '' } = {}) => {
+    const picture = document.createElement('picture');
+    if (/\.jpg$/i.test(src)) {
+      const source = document.createElement('source');
+      source.srcset = src.replace(/\.jpg$/i, '.webp');
+      source.type = 'image/webp';
+      picture.appendChild(source);
+    }
+    const img = document.createElement('img');
+    img.src = src;
+    img.alt = alt;
+    img.width = 800;
+    img.height = 600;
+    img.loading = loading;
+    img.decoding = 'async';
+    if (pos) img.style.objectPosition = pos;
+    picture.appendChild(img);
+    return picture;
+  };
 
   /* ==========================================================================
      Gaushala Photo Gallery Carousel (0001..0022) & Full Gallery Page
@@ -456,6 +589,7 @@
   const DEFAULT_GALLERY_ITEMS = [
     {
       slot: '0001',
+      category: 'photos',
       src: 'assets/gallery/0001.jpg',
       fit: 'cover',
       pos: 'center 20%',
@@ -468,6 +602,7 @@
     },
     {
       slot: '0002',
+      category: 'photos',
       src: 'assets/gallery/0002.jpg',
       fit: 'cover',
       pos: 'center 20%',
@@ -480,6 +615,7 @@
     },
     {
       slot: '0003',
+      category: 'photos',
       src: 'assets/gallery/0003.jpg',
       fit: 'cover',
       pos: 'center 35%',
@@ -492,18 +628,20 @@
     },
     {
       slot: '0004',
+      category: 'photos',
       src: 'assets/gallery/0004.jpg',
       fit: 'cover',
       pos: 'center 52%',
       tag: { hi: 'चारा भंडारण', en: 'Fodder Storage' },
       title: { hi: 'गौवंश हेतु विशाल सूखा चारा भंडार शेड', en: 'Covered Dry Fodder Storage Shed' },
       comment: {
-        hi: 'परिसर में फहराती भगवा ध्वजा के पास टीन शेड के नीचे सुरक्षित संचित सूखा चारा व भूसा भंडार, जिससे 400+ गौवंश को वर्षभर पोषण मिलता रहता है।',
-        en: 'A large tin-roofed fodder shed beside the waving saffron flag, storing dry fodder and stacked sacks to ensure year-round nutrition for 400+ sheltered cattle.'
+        hi: 'परिसर में फहराती भगवा ध्वजा के पास टीन शेड के नीचे सुरक्षित संचित सूखा चारा व भूसा भंडार, जिससे 600+ गौवंश को वर्षभर पोषण मिलता रहता है।',
+        en: 'A large tin-roofed fodder shed beside the waving saffron flag, storing dry fodder and stacked sacks to ensure year-round nutrition for 600+ sheltered cattle.'
       }
     },
     {
       slot: '0005',
+      category: 'photos',
       src: 'assets/gallery/0005.jpg',
       fit: 'contain',
       pos: 'center center',
@@ -516,6 +654,7 @@
     },
     {
       slot: '0006',
+      category: 'photos',
       src: 'assets/gallery/0006.jpg',
       fit: 'cover',
       pos: 'center 22%',
@@ -528,6 +667,7 @@
     },
     {
       slot: '0007',
+      category: 'photos',
       src: 'assets/gallery/0007.jpg',
       fit: 'cover',
       pos: 'center 22%',
@@ -540,6 +680,7 @@
     },
     {
       slot: '0008',
+      category: 'honors',
       src: 'assets/gallery/0008.jpg',
       fit: 'contain',
       pos: 'center center',
@@ -552,6 +693,7 @@
     },
     {
       slot: '0009',
+      category: 'press',
       src: 'assets/gallery/0009.jpg',
       fit: 'contain',
       pos: 'center center',
@@ -564,6 +706,7 @@
     },
     {
       slot: '0010',
+      category: 'press',
       src: 'assets/gallery/0010.jpg',
       fit: 'contain',
       pos: 'center center',
@@ -576,6 +719,7 @@
     },
     {
       slot: '0011',
+      category: 'press',
       src: 'assets/gallery/0011.jpg',
       fit: 'contain',
       pos: 'center center',
@@ -588,6 +732,7 @@
     },
     {
       slot: '0012',
+      category: 'press',
       src: 'assets/gallery/0012.jpg',
       fit: 'contain',
       pos: 'center center',
@@ -600,6 +745,7 @@
     },
     {
       slot: '0013',
+      category: 'press',
       src: 'assets/gallery/0013.jpg',
       fit: 'contain',
       pos: 'center center',
@@ -612,6 +758,7 @@
     },
     {
       slot: '0014',
+      category: 'press',
       src: 'assets/gallery/0014.jpg',
       fit: 'contain',
       pos: 'center center',
@@ -624,6 +771,7 @@
     },
     {
       slot: '0015',
+      category: 'press',
       src: 'assets/gallery/0015.jpg',
       fit: 'contain',
       pos: 'center center',
@@ -636,6 +784,7 @@
     },
     {
       slot: '0016',
+      category: 'honors',
       src: 'assets/gallery/0016.jpg',
       fit: 'contain',
       pos: 'center center',
@@ -648,6 +797,7 @@
     },
     {
       slot: '0017',
+      category: 'press',
       src: 'assets/gallery/0017.jpg',
       fit: 'contain',
       pos: 'center center',
@@ -660,6 +810,7 @@
     },
     {
       slot: '0018',
+      category: 'photos',
       src: 'assets/gallery/0018.jpg',
       fit: 'cover',
       pos: 'center 20%',
@@ -672,6 +823,7 @@
     },
     {
       slot: '0019',
+      category: 'photos',
       src: 'assets/gallery/0019.jpg',
       fit: 'cover',
       pos: 'center 28%',
@@ -684,6 +836,7 @@
     },
     {
       slot: '0020',
+      category: 'photos',
       src: 'assets/gallery/0020.jpg',
       fit: 'cover',
       pos: 'center 22%',
@@ -696,6 +849,7 @@
     },
     {
       slot: '0021',
+      category: 'photos',
       src: 'assets/gallery/0021.jpg',
       fit: 'cover',
       pos: 'center 25%',
@@ -708,6 +862,7 @@
     },
     {
       slot: '0022',
+      category: 'photos',
       src: 'assets/gallery/0022.jpg',
       fit: 'cover',
       pos: 'center 52%',
@@ -751,6 +906,105 @@
     ...item,
     isUploaded: true
   }));
+  let activeGalleryFilter = 'all';
+  try {
+    const paramFilter = new URLSearchParams(window.location.search).get('filter');
+    if (['all', 'photos', 'honors', 'press'].includes(paramFilter)) {
+      activeGalleryFilter = paramFilter;
+    }
+  } catch { /* ignore */ }
+
+  /* Lightbox state */
+  const lightboxModal = $('#lightboxModal');
+  const lightboxImg = $('#lightboxImg');
+  const lightboxStage = $('#lightboxStage');
+  const lightboxCounter = $('#lightboxCounter');
+  const lightboxTag = $('#lightboxTag');
+  const lightboxTitle = $('#lightboxTitle');
+  const lightboxDesc = $('#lightboxDesc');
+  const lightboxOpenRaw = $('#lightboxOpenRaw');
+  const lightboxZoomBtn = $('#lightboxZoomBtn');
+  const lightboxPrev = $('#lightboxPrev');
+  const lightboxNext = $('#lightboxNext');
+  let lightboxList = [];
+  let lightboxIndex = 0;
+  let lightboxZoomed = false;
+
+  const setLightboxZoom = (zoomed) => {
+    lightboxZoomed = Boolean(zoomed);
+    lightboxStage?.classList.toggle('is-zoomed', lightboxZoomed);
+    if (lightboxZoomBtn) {
+      lightboxZoomBtn.textContent = lightboxZoomed ? i18n[currentLang].lbZoomOut : i18n[currentLang].lbZoomIn;
+    }
+  };
+
+  const renderLightboxSlide = () => {
+    const item = lightboxList[lightboxIndex];
+    if (!item || !lightboxImg) return;
+    setLightboxZoom(false);
+    lightboxImg.src = item.src;
+    lightboxImg.alt = item.title[currentLang];
+    if (lightboxCounter) lightboxCounter.textContent = `${lightboxIndex + 1} / ${lightboxList.length}`;
+    if (lightboxTag) lightboxTag.textContent = item.tag[currentLang];
+    if (lightboxTitle) lightboxTitle.textContent = item.title[currentLang];
+    if (lightboxDesc) lightboxDesc.textContent = item.comment[currentLang];
+    if (lightboxOpenRaw) lightboxOpenRaw.href = item.src;
+    const multi = lightboxList.length > 1;
+    if (lightboxPrev) lightboxPrev.hidden = !multi;
+    if (lightboxNext) lightboxNext.hidden = !multi;
+  };
+
+  const openLightbox = (items, startIndex = 0) => {
+    if (!lightboxModal || !items.length) return;
+    lightboxList = items;
+    lightboxIndex = Math.max(0, Math.min(items.length - 1, startIndex));
+    renderLightboxSlide();
+    lightboxModal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    $('.lightbox__close', lightboxModal)?.focus();
+  };
+
+  const closeLightbox = () => {
+    if (!lightboxModal || lightboxModal.hidden) return;
+    lightboxModal.hidden = true;
+    setLightboxZoom(false);
+    if (lightboxImg) lightboxImg.src = '';
+    document.body.style.overflow = '';
+  };
+
+  const stepLightbox = (dir) => {
+    if (lightboxList.length < 2) return;
+    lightboxIndex = (lightboxIndex + dir + lightboxList.length) % lightboxList.length;
+    renderLightboxSlide();
+  };
+
+  lightboxPrev?.addEventListener('click', () => stepLightbox(-1));
+  lightboxNext?.addEventListener('click', () => stepLightbox(1));
+  lightboxZoomBtn?.addEventListener('click', () => setLightboxZoom(!lightboxZoomed));
+  lightboxImg?.addEventListener('click', () => setLightboxZoom(!lightboxZoomed));
+  $$('[data-close-lightbox]').forEach((el) => el.addEventListener('click', closeLightbox));
+
+  document.addEventListener('keydown', (e) => {
+    if (lightboxModal && !lightboxModal.hidden) {
+      if (e.key === 'Escape') closeLightbox();
+      else if (e.key === 'ArrowLeft') stepLightbox(-1);
+      else if (e.key === 'ArrowRight') stepLightbox(1);
+      return;
+    }
+    if (e.key === 'Escape') closeModals();
+  });
+
+  /* Homepage Honors / Press Cards -> In-Page Lightbox */
+  $$('[data-lightbox-slot]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const slot = btn.dataset.lightboxSlot;
+      const idx = galleryItems.findIndex((item) => item.slot === slot);
+      if (idx >= 0) openLightbox(galleryItems, idx);
+    });
+  });
+
+  const carouselProgressBar = $('#carouselProgressBar');
+  const carouselCounterPill = $('#carouselCounterPill');
 
   const galleryCarousel = $('#galleryCarousel');
   const galleryTrack = $('#galleryTrack');
@@ -801,6 +1055,13 @@
         const isCurrent = Number(marker.dataset.markerIndex) === activeIdx;
         marker.setAttribute('aria-current', isCurrent ? 'true' : 'false');
       });
+    }
+    const total = galleryItems.length;
+    if (carouselCounterPill && total > 0) {
+      carouselCounterPill.textContent = `${activeIdx + 1} / ${total}`;
+    }
+    if (carouselProgressBar && total > 0) {
+      carouselProgressBar.style.width = `${((activeIdx + 1) / total) * 100}%`;
     }
   };
 
@@ -897,14 +1158,7 @@
 
         const media = document.createElement('div');
         media.className = item.fit === 'contain' ? 'gallery-card__media is-contain' : 'gallery-card__media';
-        const img = document.createElement('img');
-        img.src = item.src;
-        img.alt = titleText;
-        img.width = 800;
-        img.height = 600;
-        img.loading = 'lazy';
-        img.decoding = 'async';
-        if (item.pos) img.style.objectPosition = item.pos;
+        media.appendChild(createOptimizedPicture(item.src, titleText, { loading: idx <= 1 ? 'eager' : 'lazy', pos: item.pos || '' }));
 
         const numBadge = document.createElement('span');
         numBadge.className = 'gallery-card__num tabular';
@@ -914,7 +1168,7 @@
         tagBadge.className = 'gallery-card__tag';
         tagBadge.textContent = tagText;
 
-        media.append(img, numBadge, tagBadge);
+        media.append(numBadge, tagBadge);
 
         const body = document.createElement('div');
         body.className = 'gallery-card__body';
@@ -963,8 +1217,18 @@
     }
 
     if (galleryPageGrid) {
+      const filterPills = $$('.filter-pill');
+      filterPills.forEach((pill) => {
+        const active = pill.dataset.filter === activeGalleryFilter;
+        pill.classList.toggle('is-active', active);
+        pill.setAttribute('aria-selected', String(active));
+      });
+      const visibleItems = activeGalleryFilter === 'all'
+        ? galleryItems
+        : galleryItems.filter((item) => item.category === activeGalleryFilter);
+
       galleryPageGrid.replaceChildren();
-      galleryItems.forEach((item) => {
+      visibleItems.forEach((item, visIdx) => {
         const titleText = item.title[currentLang];
         const commentText = item.comment[currentLang];
         const tagText = item.tag[currentLang];
@@ -973,28 +1237,20 @@
         gridCard.className = 'gallery-grid-card';
         gridCard.id = `photo-${item.slot}`;
 
-        const mediaLink = document.createElement('a');
-        mediaLink.href = item.src;
-        mediaLink.target = '_blank';
-        mediaLink.rel = 'noopener noreferrer';
-        mediaLink.className = 'gallery-grid-card__media-link';
-        mediaLink.setAttribute('aria-label', `${titleText} — ${ui.openPhotoHint}`);
+        const mediaBtn = document.createElement('button');
+        mediaBtn.type = 'button';
+        mediaBtn.className = 'gallery-grid-card__media-btn';
+        mediaBtn.setAttribute('aria-label', `${titleText} — ${ui.openPhotoHint}`);
+        mediaBtn.addEventListener('click', () => openLightbox(visibleItems, visIdx));
 
         const gridMedia = document.createElement('div');
         gridMedia.className = item.fit === 'contain' ? 'gallery-grid-card__media is-contain' : 'gallery-grid-card__media';
-        const gridImg = document.createElement('img');
-        gridImg.src = item.src;
-        gridImg.alt = titleText;
-        gridImg.width = 800;
-        gridImg.height = 600;
-        gridImg.loading = 'lazy';
-        gridImg.decoding = 'async';
-        if (item.pos) gridImg.style.objectPosition = item.pos;
+        gridMedia.appendChild(createOptimizedPicture(item.src, titleText, { loading: visIdx < 6 ? 'eager' : 'lazy', pos: item.pos || '' }));
         const zoomChip = document.createElement('span');
         zoomChip.className = 'gallery-grid-card__zoom';
         zoomChip.textContent = ui.fullViewHint;
-        gridMedia.append(gridImg, zoomChip);
-        mediaLink.appendChild(gridMedia);
+        gridMedia.appendChild(zoomChip);
+        mediaBtn.appendChild(gridMedia);
 
         const caption = document.createElement('div');
         caption.className = 'gallery-grid-card__caption';
@@ -1016,7 +1272,7 @@
         gridComment.textContent = commentText;
 
         caption.append(meta, gridTitle, gridComment);
-        gridCard.append(mediaLink, caption);
+        gridCard.append(mediaBtn, caption);
         galleryPageGrid.appendChild(gridCard);
       });
     }
@@ -1172,13 +1428,20 @@
     });
   }
 
-  onLanguageChanged = () => {
-    renderGalleryContent({ resetPosition: false });
-  };
-
   if (galleryPageGrid) {
     renderGalleryContent({ resetPosition: false });
+    $$('.filter-pill').forEach((pill) => {
+      pill.addEventListener('click', () => {
+        activeGalleryFilter = pill.dataset.filter || 'all';
+        renderGalleryContent({ resetPosition: false });
+      });
+    });
   }
+
+  onLanguageChanged = () => {
+    renderGalleryContent({ resetPosition: false });
+    if (lightboxModal && !lightboxModal.hidden) renderLightboxSlide();
+  };
 
   /* Load gallery photos from assets/gallery/ via server manifest */
   (async () => {
@@ -1197,6 +1460,7 @@
         const uploadedSrc = uploadedMap[base.slot];
         return {
           slot: base.slot,
+          category: base.category || 'photos',
           src: uploadedSrc || base.src,
           fit: base.fit || 'cover',
           pos: base.pos || 'center center',
@@ -1224,6 +1488,38 @@
     }
   })();
 
+  /* Animated Stats Counter (respects reduced motion) */
+  const statEls = $$('[data-count]');
+  if (statEls.length && !prefersReducedMotion() && 'IntersectionObserver' in window) {
+    const animateStat = (el) => {
+      const target = Number(el.dataset.count) || 0;
+      const start = Number(el.dataset.start) || 0;
+      const suffix = el.dataset.suffix || '';
+      const duration = 850;
+      const t0 = performance.now();
+      const tick = (now) => {
+        const p = Math.min(1, (now - t0) / duration);
+        const eased = 1 - Math.pow(1 - p, 3);
+        const val = Math.round(start + (target - start) * eased);
+        el.textContent = `${val}${suffix}`;
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    };
+    const statIO = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            animateStat(entry.target);
+            statIO.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.4 }
+    );
+    statEls.forEach((el) => statIO.observe(el));
+  }
+
   /* Scroll Reveal Observer */
   const revealItems = $$('.reveal');
   if ('IntersectionObserver' in window && revealItems.length) {
@@ -1236,7 +1532,7 @@
           }
         });
       },
-      { threshold: 0.1, rootMargin: '0px 0px -30px 0px' }
+      { threshold: 0.06, rootMargin: '0px 0px 40px 0px' }
     );
     revealItems.forEach((item) => io.observe(item));
   } else {
