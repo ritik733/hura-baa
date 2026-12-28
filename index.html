@@ -744,7 +744,7 @@
                 </div>
                 <div class="field">
                   <label for="donorMobile">मोबाइल नंबर <span class="lbl-en">(Mobile No.)</span></label>
-                  <input type="tel" id="donorMobile" inputmode="numeric" placeholder="10 अंकों का मोबाइल नंबर" maxlength="14" />
+                  <input type="tel" id="donorMobile" inputmode="numeric" placeholder="10 अंकों का मोबाइल नंबर" maxlength="10" pattern="[0-9]{10}" autocomplete="tel" />
                 </div>
                 <div class="field">
                   <label for="donorAmount">दान राशि (₹) <span class="lbl-en">(Amount in INR)</span></label>
@@ -780,10 +780,6 @@
                   <span class="bi-hi">व्हाट्सएप पर विवरण व स्क्रीनशॉट भेजें</span>
                   <span class="bi-en">Send Details on WhatsApp</span>
                 </button>
-                <button type="button" class="btn btn--outline-maroon" id="printCertificateBtn">
-                  <span class="bi-hi">आभार-पत्र प्रिंट करें</span>
-                  <span class="bi-en">Print Aabhar-Patra</span>
-                </button>
               </div>
               <p class="privacy-note">
                 <span class="bi-hi">आपका विवरण किसी सर्वर पर सुरक्षित (सेव) नहीं होता; यह सीधे आपके व्हाट्सएप ऐप में खुलता है।</span>
@@ -800,7 +796,7 @@
               <div class="aabhar-top-meta">
                 <span>रजि. नं. 25/प्रतापगढ़/2015-16</span>
                 <span class="aabhar-motto">॥ गौ सेवा राष्ट्र सेवा ॥</span>
-                <span class="tabular">80G: AABTH9221MF2024101</span>
+                <span class="tabular">80G: AABTH9221MF20*****</span>
               </div>
 
               <div class="aabhar-header">

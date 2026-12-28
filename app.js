@@ -484,6 +484,11 @@
     });
   });
 
+  donorMobile?.addEventListener('input', () => {
+    const digits = donorMobile.value.replace(/\D/g, '').slice(0, 10);
+    if (donorMobile.value !== digits) donorMobile.value = digits;
+  });
+
   [donorName, donorCity, donorAmount, paymentMode, sevaPurpose].forEach((el) => {
     el?.addEventListener('input', updatePreview);
     el?.addEventListener('change', updatePreview);
@@ -493,9 +498,15 @@
   /* Pre-filled WhatsApp Receipt Confirmation Generator */
   $('#donorForm')?.addEventListener('submit', (e) => {
     e.preventDefault();
+    const rawMobile = donorMobile?.value.replace(/\D/g, '') || '';
+    if (rawMobile && rawMobile.length !== 10) {
+      showToast('कृपया सही 10 अंकों का मोबाइल नंबर दर्ज करें / Please enter a valid 10-digit mobile number');
+      donorMobile?.focus();
+      return;
+    }
     const name = donorName?.value.trim() || '—';
     const city = donorCity?.value.trim() || '—';
-    const mobile = donorMobile?.value.trim() || '—';
+    const mobile = rawMobile || '—';
     const amt = formatINR(donorAmount?.value || 0);
     const mode = paymentMode?.value || 'UPI / QR स्कैन';
     const purpose = sevaPurpose?.value || 'गौ सेवा';
@@ -519,12 +530,6 @@
     const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
     window.open(waUrl, '_blank', 'noopener,noreferrer');
     showToast('व्हाट्सएप संदेश तैयार हो गया — कृपया स्क्रीनशॉट संलग्न करें!');
-  });
-
-  /* Print Sample Aabhar-Patra */
-  $('#printCertificateBtn')?.addEventListener('click', () => {
-    updatePreview();
-    window.print();
   });
 
   /* QR Modal */
