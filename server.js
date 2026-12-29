@@ -10,6 +10,17 @@ const REQUESTED_PORT = process.env.PORT ? Number(process.env.PORT) : null;
 const DEFAULT_PORT = 3000;
 const MAX_PORT_ATTEMPTS = 20;
 
+const SECTION_ROUTES = new Set([
+  '/about',
+  '/seva',
+  '/honors',
+  '/donate',
+  '/festivals',
+  '/committee',
+  '/faq',
+  '/contact',
+]);
+
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
@@ -52,7 +63,30 @@ const server = http.createServer((req, res) => {
     return;
   }
 
-  const reqPathname = (req.url || '/').split('?')[0];
+  const rawUrl = req.url || '/';
+  const qIndex = rawUrl.indexOf('?');
+  const reqPathname = qIndex >= 0 ? rawUrl.slice(0, qIndex) : rawUrl;
+  const reqQuery = qIndex >= 0 ? rawUrl.slice(qIndex) : '';
+
+  if (reqPathname === '/index.html') {
+    res.writeHead(301, { Location: `/${reqQuery}` });
+    res.end();
+    return;
+  }
+  if (reqPathname === '/gallery.html') {
+    res.writeHead(301, { Location: `/gallery${reqQuery}` });
+    res.end();
+    return;
+  }
+  if (reqPathname.length > 1 && reqPathname.endsWith('/')) {
+    const trimmed = reqPathname.replace(/\/+$/, '');
+    if (trimmed === '/gallery' || SECTION_ROUTES.has(trimmed)) {
+      res.writeHead(301, { Location: `${trimmed}${reqQuery}` });
+      res.end();
+      return;
+    }
+  }
+
   if (reqPathname === '/gallery-manifest.json') {
     buildGalleryManifest(ROOT_DIR, (manifest) => {
       const payload = JSON.stringify(manifest);
@@ -69,7 +103,14 @@ const server = http.createServer((req, res) => {
     return;
   }
 
-  let filePath = resolveSafePath(req.url);
+  let routeUrl = rawUrl;
+  if (SECTION_ROUTES.has(reqPathname)) {
+    routeUrl = '/index.html';
+  } else if (reqPathname === '/gallery') {
+    routeUrl = '/gallery.html';
+  }
+
+  let filePath = resolveSafePath(routeUrl);
   if (!filePath) {
     res.writeHead(403, { 'Content-Type': 'text/plain; charset=utf-8' });
     res.end('Forbidden');

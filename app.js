@@ -552,7 +552,7 @@
   /* One-click Website Share (Web Share API with WhatsApp fallback) */
   $$('[data-share-site]').forEach((btn) => {
     btn.addEventListener('click', async () => {
-      const shareUrl = 'https://hura-baa.vercel.app/';
+      const shareUrl = 'https://www.hurabagausevasansthan.com/';
       const shareTitle = 'हुरा बा गौ सेवा संस्थान, करजू (प्रतापगढ़)';
       const shareText = 'हुरा बा गौ सेवा संस्थान (स्था. 2015, 80G प्रमाणित) — 600+ गौवंश की निःस्वार्थ सेवा। देखें व सहयोग करें:';
       if (navigator.share) {
@@ -1157,7 +1157,7 @@
         slide.dataset.markerName = ui.markerLabel(idx + 1, titleText);
 
         const cardLink = document.createElement('a');
-        cardLink.href = `gallery.html#photo-${item.slot}`;
+        cardLink.href = `/gallery#photo-${item.slot}`;
         cardLink.className = 'gallery-card';
         cardLink.setAttribute('aria-label', `${titleText} — ${ui.openPhotoHint}`);
 
@@ -1523,6 +1523,72 @@
       { threshold: 0.4 }
     );
     statEls.forEach((el) => statIO.observe(el));
+  }
+
+  /* Clean Path Routing for Homepage Sections (/about, /donate, /seva, etc.) */
+  const SECTION_ROUTES = new Set(['about', 'seva', 'honors', 'donate', 'festivals', 'committee', 'faq', 'contact']);
+  const isHttp = window.location.protocol === 'http:' || window.location.protocol === 'https:';
+  const isGalleryPage = Boolean(galleryPageGrid);
+
+  const scrollToSectionId = (id, behavior = 'smooth') => {
+    if (!id || id === 'home') {
+      window.scrollTo({ top: 0, behavior });
+      return true;
+    }
+    const target = document.getElementById(id);
+    if (!target) return false;
+    target.scrollIntoView({ behavior, block: 'start' });
+    return true;
+  };
+
+  if (isHttp && !isGalleryPage) {
+    const cleanPath = window.location.pathname.replace(/\/+$/, '') || '/';
+    const seg = cleanPath.replace(/^\/+/, '');
+    const hashId = window.location.hash.replace(/^#/, '');
+
+    // Upgrade legacy /index.html#about or /#about to /about without reloading
+    if ((cleanPath === '/' || cleanPath === '/index.html') && SECTION_ROUTES.has(hashId)) {
+      history.replaceState(null, '', `/${hashId}`);
+      requestAnimationFrame(() => scrollToSectionId(hashId, 'auto'));
+    } else if (SECTION_ROUTES.has(seg)) {
+      requestAnimationFrame(() => scrollToSectionId(seg, 'auto'));
+    }
+
+    // Intercept same-site section links for smooth scrolling + clean URL updates
+    document.addEventListener('click', (e) => {
+      const link = e.target.closest('a[href]');
+      if (!link || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+      const href = link.getAttribute('href') || '';
+      let targetId = null;
+      if (href === '/') {
+        targetId = 'home';
+      } else if (href.startsWith('/') && SECTION_ROUTES.has(href.slice(1))) {
+        targetId = href.slice(1);
+      } else if (href.startsWith('#') && SECTION_ROUTES.has(href.slice(1))) {
+        targetId = href.slice(1);
+      }
+      if (!targetId) return;
+      if (scrollToSectionId(targetId, 'smooth')) {
+        e.preventDefault();
+        const nextUrl = targetId === 'home' ? '/' : `/${targetId}`;
+        if (window.location.pathname !== nextUrl || window.location.hash) {
+          history.pushState(null, '', nextUrl);
+        }
+        if (navToggle && mobileDrawer && !mobileDrawer.hidden) {
+          navToggle.setAttribute('aria-expanded', 'false');
+          mobileDrawer.hidden = true;
+        }
+      }
+    });
+
+    window.addEventListener('popstate', () => {
+      const p = window.location.pathname.replace(/\/+$/, '').replace(/^\/+/, '');
+      if (SECTION_ROUTES.has(p)) {
+        scrollToSectionId(p, 'smooth');
+      } else if (!p && !window.location.hash) {
+        scrollToSectionId('home', 'smooth');
+      }
+    });
   }
 
   /* Scroll Reveal Observer */

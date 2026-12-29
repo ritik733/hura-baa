@@ -1,4 +1,16 @@
 {
   "buildCommand": "npm run build",
-  "outputDirectory": "."
+  "outputDirectory": ".",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/about", "destination": "/index.html" },
+    { "source": "/seva", "destination": "/index.html" },
+    { "source": "/honors", "destination": "/index.html" },
+    { "source": "/donate", "destination": "/index.html" },
+    { "source": "/festivals", "destination": "/index.html" },
+    { "source": "/committee", "destination": "/index.html" },
+    { "source": "/faq", "destination": "/index.html" },
+    { "source": "/contact", "destination": "/index.html" }
+  ]
 }
